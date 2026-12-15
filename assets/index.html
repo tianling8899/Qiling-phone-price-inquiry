@@ -74,7 +74,7 @@ button:active{opacity:.75}
 .devices button.on{background:#2f6fed;color:#fff;border-color:#2f6fed}
 </style></head><body>
 <header>
-<div class="headTop"><h1>数码价格查询</h1><button id="creatorBtn">创作者</button></div>
+<div class="headTop"><h1>数码价格查询</h1><button id="noticeBtn" style="margin-right:8px">公告</button><button id="creatorBtn">创作者</button></div>
 <div class="sub">数据日期：<span id="dataDate">2026-12-15</span> · 打开自动更新，实时价点购买渠道看</div>
 <div class="sub" style="background:#141d31;border:1px solid #263453;border-radius:12px;padding:10px 12px;margin-top:10px">📅 <b style="color:#eef2f8">更新规则：</b>价格每天上午 10:35 自动刷新，约 11:44 同步到应用；在此之前打开，显示的是前一天的价格。点「刷新价格」可手动拉取已同步的最新数据。</div>
 <div class="row"><button id="refreshBtn">刷新价格</button><button id="valuationBtn" style="background:#f5a623;color:#1a1200">📱 我的设备估价</button><span id="status"></span></div>
@@ -279,6 +279,36 @@ document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboar
 <style>.pickBtn{background:#141d31;color:#eef2f8;border:1px solid #263453;border-radius:14px;padding:13px 14px;font-weight:700;font-size:15px}
 .pickChip{padding:11px 16px;border-radius:999px;font-weight:700;background:#22304f;color:#fff;border:0}
 .pickChip.on{background:#2f6fed}</style>
+
+<div id="noticeSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:36;overflow:auto">
+<div style="background:#101827;margin:24px 14px;border-radius:18px;padding:20px;line-height:1.75">
+<button class="close" id="noticeClose">✕</button>
+<h2 style="margin:0 0 4px">📢 公告栏</h2>
+<div class="sub">2026-12-16 · v1.4.11 更新播报</div>
+<div style="margin-top:12px">
+<b>改名与品牌</b><br>应用改名「数码价格查询」，换上新图标。<br><br>
+<b>电脑模块</b><br>新增手机/电脑切换，电脑分新机、二手、配件、硬件，带购买渠道。<br><br>
+<b>我的设备估价（新功能）</b><br>识别前先征得你的同意，只在本机用不上传；自动识别品牌型号（如 iQOO Neo10），按最新回收价结合损坏程度估算区间。估价仅供参考，不同平台商家报价不一样，还受加价券、补贴、活动与验机结果影响，最终以实际交易报价为准。<br><br>
+<b>数据扩充</b><br>全品牌 1107 款安卓机型回收价入库，总数据 1299 条。<br><br>
+<b>创作者</b><br>共创者姚泓宇加入创作者页。<br><br>
+<b>体验优化</b><br>同意并进入只在首次出现；全应用去掉安卓原生下拉，改自制选择面板；修复估价相关问题。<br><br>
+<b>公告栏（本次新增）</b><br>以后每次更新都会在这里播报，更新弹窗只出现一次，想回看随时点右上角「公告」。
+</div>
+<button id="noticeOk" style="width:100%;background:#2f6fed;color:#fff;font-weight:800;font-size:16px;padding:14px;margin-top:16px">知道了</button>
+</div></div>
+<script>
+(function(){
+ var KEY="ppd_notice_v1411";
+ function show(){document.getElementById("noticeSheet").style.display="block";}
+ function hide(){document.getElementById("noticeSheet").style.display="none";try{localStorage.setItem(KEY,"1");}catch(e){}}
+ document.getElementById("noticeBtn").onclick=show;
+ document.getElementById("noticeClose").onclick=hide;
+ document.getElementById("noticeOk").onclick=hide;
+ var seen=false;try{seen=!!localStorage.getItem(KEY);}catch(e){}
+ var agreed=false;try{agreed=!!localStorage.getItem("ppd_disclaimer_agreed");}catch(e){}
+ if(!seen&&agreed)setTimeout(show,600);
+})();
+</script>
 <div id="disclaimerSheet"><div class="box">
 <h2>免责声明</h2>
 <p><b>本应用为免费开源软件，仅供学习交流与价格参考，不收取任何费用。</b></p>
@@ -296,7 +326,7 @@ document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboar
 <script>
 var disclaimerFromCreator=false;
 function openDisclaimer(fromCreator){disclaimerFromCreator=!!fromCreator;document.getElementById("agreeBtn").textContent=fromCreator?"关闭":"同意并进入";document.getElementById("disclaimerSheet").style.display="block";}
-document.getElementById("agreeBtn").onclick=()=>{if(!disclaimerFromCreator){try{localStorage.setItem("ppd_disclaimer_agreed","1");}catch(e){}}document.getElementById("disclaimerSheet").style.display="none";};
+document.getElementById("agreeBtn").onclick=()=>{if(!disclaimerFromCreator){try{localStorage.setItem("ppd_disclaimer_agreed","1");if(!localStorage.getItem("ppd_notice_v1411"))setTimeout(()=>{document.getElementById("noticeSheet").style.display="block";},500);}catch(e){}}document.getElementById("disclaimerSheet").style.display="none";};
 try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}catch(e){openDisclaimer(false);}
 </script>
 
