@@ -6898,6 +6898,138 @@
    "updatedAt": "2026-12-16T06:24:00+08:00",
    "valueLabel": "参考价",
    "watched": false
+  },
+  {
+   "brand": "iQOO",
+   "category": "used",
+   "deviceType": "phone",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 1750
+    }
+   ],
+   "id": 198,
+   "isEstimate": false,
+   "name": "Neo10 回收价",
+   "note": "门店回收参考价，按成色档位，最终以验机为准",
+   "prevPrice": null,
+   "price": 1750,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月15日",
+   "sourceName": "chengzidianxun.com",
+   "sourceUrl": "https://www.chengzidianxun.com/prices/android/iqoo-neo10-5g",
+   "spec": "16GB+512GB 充新",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "回收参考价",
+   "updatedAt": "2026-12-16T06:35:00+08:00",
+   "valueLabel": "回收参考价",
+   "watched": false
+  },
+  {
+   "brand": "iQOO",
+   "category": "used",
+   "deviceType": "phone",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 1650
+    }
+   ],
+   "id": 199,
+   "isEstimate": false,
+   "name": "Neo10 回收价",
+   "note": "门店回收参考价，按成色档位，最终以验机为准",
+   "prevPrice": null,
+   "price": 1650,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月15日",
+   "sourceName": "chengzidianxun.com",
+   "sourceUrl": "https://www.chengzidianxun.com/prices/android/iqoo-neo10-5g",
+   "spec": "16GB+512GB 靓机",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "回收参考价",
+   "updatedAt": "2026-12-16T06:35:00+08:00",
+   "valueLabel": "回收参考价",
+   "watched": false
+  },
+  {
+   "brand": "iQOO",
+   "category": "used",
+   "deviceType": "phone",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 1650
+    }
+   ],
+   "id": 200,
+   "isEstimate": false,
+   "name": "Neo10 回收价",
+   "note": "门店回收参考价，按成色档位，最终以验机为准",
+   "prevPrice": null,
+   "price": 1650,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月15日",
+   "sourceName": "chengzidianxun.com",
+   "sourceUrl": "https://www.chengzidianxun.com/prices/android/iqoo-neo10-5g",
+   "spec": "12GB+512GB 充新",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "回收参考价",
+   "updatedAt": "2026-12-16T06:35:00+08:00",
+   "valueLabel": "回收参考价",
+   "watched": false
+  },
+  {
+   "brand": "iQOO",
+   "category": "used",
+   "deviceType": "phone",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 1450
+    }
+   ],
+   "id": 201,
+   "isEstimate": false,
+   "name": "Neo10 回收价",
+   "note": "门店回收参考价，按成色档位，最终以验机为准",
+   "prevPrice": null,
+   "price": 1450,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月15日",
+   "sourceName": "chengzidianxun.com",
+   "sourceUrl": "https://www.chengzidianxun.com/prices/android/iqoo-neo10-5g",
+   "spec": "12GB+256GB 充新",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "回收参考价",
+   "updatedAt": "2026-12-16T06:35:00+08:00",
+   "valueLabel": "回收参考价",
+   "watched": false
   }
  ]
 }
