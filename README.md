@@ -9,7 +9,7 @@
 数据每天自动更新，打开即是最新行情。无论是玩机换机前摸底、收机出机时定价，还是日常盯盘看趋势，手机价格查询都让你快人一步。
 
 - 安装后应用名：**手机价格查询**
-- 包名 `com.maomao.phoneprice`，versionCode 13，versionName 1.4.7，minSdk 24，targetSdk 34，只申请 INTERNET 权限。
+- 包名 `com.maomao.phoneprice`，versionCode 14，versionName 1.4.8，minSdk 24，targetSdk 34，只申请 INTERNET 权限。
 - 图标为猫猫头像照片。
 
 ## 下载安装
@@ -52,6 +52,9 @@ bash build.sh
 - jsDelivr 对 @main 有缓存，raw 源更新更快；两个源都试、取日期较新者。
 
 ## 更新内容
+
+### v1.4.8（2026-12-16）
+- 新增：共创者姚泓宇加入创作者页（头像已上墙），共创者不再虚位以待。
 
 ### v1.4.7（2026-12-16）
 - 数据扩充：二手回收价库加入全品牌 1107 款安卓机型（华为/荣耀/小米/REDMI/OPPO/一加/realme/vivo/iQOO/三星等，2026年12月15日门店最高回收参考价），应用总数据达 1299 条；设备估价可匹配机型大幅增加。
