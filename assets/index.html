@@ -77,7 +77,7 @@ button:active{opacity:.75}
 <div class="headTop"><h1>数码价格查询</h1><button id="creatorBtn">创作者</button></div>
 <div class="sub">数据日期：<span id="dataDate">2026-12-15</span> · 打开自动更新，实时价点购买渠道看</div>
 <div class="sub" style="background:#141d31;border:1px solid #263453;border-radius:12px;padding:10px 12px;margin-top:10px">📅 <b style="color:#eef2f8">更新规则：</b>价格每天上午 10:35 自动刷新，约 11:44 同步到应用；在此之前打开，显示的是前一天的价格。点「刷新价格」可手动拉取已同步的最新数据。</div>
-<div class="row"><button id="refreshBtn">刷新价格</button><span id="status"></span></div>
+<div class="row"><button id="refreshBtn">刷新价格</button><button id="valuationBtn" style="background:#f5a623;color:#1a1200">📱 我的设备估价</button><span id="status"></span></div>
 </header>
 <div class="devices" id="devices"><button data-d="phone" class="on">📱 手机</button><button data-d="computer">💻 电脑</button></div>
 <nav class="tabs" id="tabs"></nav>
@@ -242,6 +242,25 @@ document.getElementById("creatorDisclaimer").onclick=()=>{document.getElementByI
 document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboard.writeText("SYH2009DS");document.getElementById("copyStatus").textContent="已复制，去微信添加吧";}catch(e){document.getElementById("copyStatus").textContent="长按微信号手动复制";}};
 </script>
 
+
+<div id="valuationSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:35;overflow:auto">
+<div style="background:#101827;margin:24px 14px;border-radius:18px;padding:20px;line-height:1.7">
+<button class="close" id="valuationClose">✕</button>
+<h2 style="margin:0 0 8px">我的设备估价</h2>
+<div id="deviceInfo" class="sub">正在识别设备…</div>
+<div style="margin-top:12px"><b>估价基准机型</b><br><select id="valModel" style="width:100%;padding:12px;border-radius:12px;background:#141d31;color:#eef2f8;border:1px solid #263453"></select>
+<div class="sub">已按识别型号自动匹配最接近的回收价机型，可手动改选。</div></div>
+<div style="display:grid;gap:10px;margin-top:14px">
+<label>屏幕 <select id="valScreen" style="width:100%;padding:10px;border-radius:10px;background:#141d31;color:#eef2f8"><option value="0">完好无划痕</option><option value="5">轻微划痕 -5%</option><option value="25">碎屏/漏液 -25%</option></select></label>
+<label>后盖/边框 <select id="valBody" style="width:100%;padding:10px;border-radius:10px;background:#141d31;color:#eef2f8"><option value="0">完好</option><option value="5">磕碰掉漆 -5%</option><option value="15">后盖碎裂 -15%</option></select></label>
+<label>功能 <select id="valFunc" style="width:100%;padding:10px;border-radius:10px;background:#141d31;color:#eef2f8"><option value="0">全部正常</option><option value="10">个别功能异常 -10%</option><option value="30">重要功能损坏 -30%</option></select></label>
+<label>维修史 <select id="valRepair" style="width:100%;padding:10px;border-radius:10px;background:#141d31;color:#eef2f8"><option value="0">无拆修</option><option value="15">换过屏/电池 -15%</option><option value="25">主板维修/进水 -25%</option></select></label>
+<label>电池健康 <select id="valBattery" style="width:100%;padding:10px;border-radius:10px;background:#141d31;color:#eef2f8"><option value="0">90%以上</option><option value="5">85%-90% -5%</option><option value="10">80%-85% -10%</option><option value="20">80%以下 -20%</option></select></label>
+</div>
+<button id="valCalc" style="width:100%;background:#2f6fed;color:#fff;font-weight:800;font-size:16px;padding:14px;margin-top:16px">开始估价</button>
+<div id="valResult" style="margin-top:14px"></div>
+<div style="background:#2a2113;border:1px solid #6b5518;border-radius:12px;padding:12px;margin-top:14px;color:#ffd98a;font-size:13px"><b>估价免责声明：</b>本估价根据应用内最新回收价与您自选的损坏程度估算，<b>价格仅供参考</b>，与实际售卖/回收价格可能存在差异。不同平台、不同商家、不同时间的回收报价不一样，还可能受加价券、补贴、活动、成色验机结果等因素影响，最终价格以实际交易平台验机报价为准。本应用不对估价与实际成交价的差异承担责任。设备信息仅在本机识别用于估价，不上传。</div>
+</div></div>
 <div id="disclaimerSheet"><div class="box">
 <h2>免责声明</h2>
 <p><b>本应用为免费开源软件，仅供学习交流与价格参考，不收取任何费用。</b></p>
@@ -261,5 +280,34 @@ var disclaimerFromCreator=false;
 function openDisclaimer(fromCreator){disclaimerFromCreator=!!fromCreator;document.getElementById("agreeBtn").textContent=fromCreator?"关闭":"同意并进入";document.getElementById("disclaimerSheet").style.display="block";}
 document.getElementById("agreeBtn").onclick=()=>{if(!disclaimerFromCreator){try{localStorage.setItem("ppd_disclaimer_agreed","1");}catch(e){}}document.getElementById("disclaimerSheet").style.display="none";};
 try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}catch(e){openDisclaimer(false);}
+</script>
+
+<script>
+(function(){
+ var btn=document.getElementById("valuationBtn");if(!btn)return;
+ function device(){try{return JSON.parse(window.AndroidDevice.getDeviceInfo());}catch(e){return null;}}
+ function usedPhones(){return DATA.items.filter(i=>(i.deviceType||"phone")==="phone"&&i.category==="used"&&i.price);}
+ btn.onclick=function(){
+  document.getElementById("valuationSheet").style.display="block";
+  var d=device(),info=document.getElementById("deviceInfo");
+  if(d&&d.model){info.innerHTML="已识别：<b style='color:#eef2f8'>"+esc(d.manufacturer||d.brand)+" "+esc(d.model)+"</b> · 安卓 "+esc(d.android)+" · 内存约 "+d.ramGB+"GB · 存储约 "+d.storageGB+"GB · 电量 "+(d.batteryLevel>=0?d.batteryLevel+"%":"未知")+" · 电池状态 "+esc(d.batteryHealth);}
+  else info.textContent="未能自动识别设备（网页版无此权限），请手动选择机型估价。";
+  var sel=document.getElementById("valModel"),list=usedPhones();
+  sel.innerHTML=list.map(i=>'<option value="'+i.id+'">'+esc(i.brand+" "+i.name+" "+(i.spec||""))+" · 基准 "+money(i.price)+"</option>").join("");
+  if(d&&d.model){var m=d.model.toLowerCase().replace(/[^a-z0-9]/g,"");var best=null,bs=0;
+   list.forEach(i=>{var n=(i.brand+i.name).toLowerCase().replace(/[^a-z0-9]/g,"");var s=0;for(var k=0;k<m.length-2;k++){if(n.indexOf(m.substr(k,3))>=0)s++;}if(s>bs){bs=s;best=i;}});
+   if(best&&bs>0)sel.value=best.id;}
+ };
+ document.getElementById("valuationClose").onclick=function(){document.getElementById("valuationSheet").style.display="none";};
+ document.getElementById("valCalc").onclick=function(){
+  var id=+document.getElementById("valModel").value;
+  var item=DATA.items.find(i=>i.id===id);if(!item)return;
+  var parts=[["屏幕",+document.getElementById("valScreen").value],["后盖/边框",+document.getElementById("valBody").value],["功能",+document.getElementById("valFunc").value],["维修史",+document.getElementById("valRepair").value],["电池健康",+document.getElementById("valBattery").value]];
+  var total=parts.reduce((a,p)=>a+p[1],0);if(total>90)total=90;
+  var est=Math.round(item.price*(1-total/100));
+  var lo=Math.round(est*0.9),hi=Math.round(est*1.1);
+  document.getElementById("valResult").innerHTML='<div style="background:#141d31;border-radius:14px;padding:16px;text-align:center"><div class="sub">估价区间（仅供参考）</div><div style="font-size:30px;font-weight:900;color:#ffd98a">¥'+lo.toLocaleString()+' - ¥'+hi.toLocaleString()+'</div><div class="sub">基准：'+esc(item.brand+" "+item.name)+" "+money(item.price)+"（来源 "+esc(item.sourceName||"")+" "+esc(item.sourceDate||"")+'）<br>损坏扣减合计 -'+total+'%'+(parts.filter(p=>p[1]>0).map(p=>" · "+p[0]+" -"+p[1]+"%").join(""))+'</div></div>';
+ };
+})();
 </script>
 </body></html>
