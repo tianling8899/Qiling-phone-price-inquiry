@@ -9,12 +9,12 @@
 数据每天自动更新，打开即是最新行情。无论是玩机换机前摸底、收机出机时定价，还是日常盯盘看趋势，手机价格查询都让你快人一步。
 
 - 安装后应用名：**手机价格查询**
-- 包名 `com.maomao.phoneprice`，versionCode 4，versionName 1.3，minSdk 24，targetSdk 34，只申请 INTERNET 权限。
+- 包名 `com.maomao.phoneprice`，versionCode 5，versionName 1.4，minSdk 24，targetSdk 34，只申请 INTERNET 权限。
 - 图标为猫猫头像照片。
 
 ## 下载安装
 
-点这里下载安卓安装包（推荐最新版 v1.3）：[手机价格查询.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/%E6%89%8B%E6%9C%BA%E4%BB%B7%E6%A0%BC%E6%9F%A5%E8%AF%A2.apk)
+点这里下载安卓安装包（推荐最新版 v1.4）：[手机价格查询.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/%E6%89%8B%E6%9C%BA%E4%BB%B7%E6%A0%BC%E6%9F%A5%E8%AF%A2.apk)
 
 旧版 v1.1 也保留下载，可自由选择：[手机价格查询.apk (1)](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/%E6%89%8B%E6%9C%BA%E4%BB%B7%E6%A0%BC%E6%9F%A5%E8%AF%A2.apk%20%281%29)
 
@@ -52,6 +52,9 @@ bash build.sh
 - jsDelivr 对 @main 有缓存，raw 源更新更快；两个源都试、取日期较新者。
 
 ## 更新内容
+
+### v1.4（2026-12-15）
+- 免责声明改为进入软件时先弹出全文，用户点击「同意并进入」后使用；创作者界面内也可查看免责声明全文。
 
 ### v1.3（2026-12-15）
 - 首页显眼位置新增免责声明：本应用为免费开源软件，价格仅供参考，不构成购买、出售或投资建议；二手验机、硬件估算、第三方渠道与决策风险等说明可在应用内点开查看全文。
