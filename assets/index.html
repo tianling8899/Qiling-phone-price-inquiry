@@ -60,10 +60,19 @@ button:active{opacity:.75}
 .contact{margin-top:18px;background:#0b0f1a;border:1px solid #263453;border-radius:16px;padding:16px;text-align:center;line-height:1.7}
 .contact b{font-size:18px;color:#8fd0a8;letter-spacing:.5px}
 #copyWx{margin-top:10px;background:#2f6fed;color:#fff;font-weight:700}
+
+#disclaimerBar{margin-top:12px;background:#2a2113;border:1px solid #8a6d2f;color:#ffd98a;border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.6;cursor:pointer}
+#disclaimerBar b{color:#ffe9b0}
+#disclaimerSheet{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;z-index:31}
+#disclaimerSheet .box{position:absolute;left:0;right:0;bottom:0;max-height:88vh;overflow:auto;background:#121a2c;border-radius:22px 22px 0 0;padding:22px 18px 36px}
+#disclaimerSheet h2{margin:2px 0 10px;font-size:22px}
+#disclaimerSheet p{color:#c7d2e6;font-size:14px;line-height:1.75;margin:10px 0}
+#disclaimerSheet b{color:#eef2f8}
 </style></head><body>
 <header>
 <div class="headTop"><h1>手机价格查询</h1><button id="creatorBtn">创作者</button></div>
 <div class="sub">数据日期：<span id="dataDate">2026-12-15</span> · 打开自动更新，实时价点购买渠道看</div>
+<div id="disclaimerBar">⚠️ <b>免责声明：</b>本应用为免费开源软件，价格仅供参考，不构成购买、出售或投资建议，实际价格以渠道页面为准。点此查看全文 ›</div>
 <div class="row"><button id="refreshBtn">刷新价格</button><span id="status"></span></div>
 </header>
 <nav class="tabs" id="tabs"></nav>
@@ -169,7 +178,7 @@ function openItem(id){
   <div class="meta">来源 ${esc(i.sourceName||"")} ${esc(i.sourceDate||"")}${i.isEstimate?" · 含估算":""}</div>
   <div class="sec">购买渠道</div>
   ${channels(i)}
-  <div class="note">实际到手价、优惠和国补资格以渠道页面为准，不同渠道和地区可能不同。</div>
+  <div class="note">实际到手价、优惠和国补资格以渠道页面为准，不同渠道和地区可能不同。本应用为免费开源软件，价格仅供参考，不构成购买建议。</div>
   ${hw?`<div class="sec">硬件构成</div>${hw}`:""}
   ${i.hardwareImpact?`<div class="sec">硬件对价格的影响</div><div class="note">${esc(i.hardwareImpact)}</div>`:""}
   <div class="watch">
@@ -223,5 +232,24 @@ document.getElementById("creatorBtn").onclick=()=>{document.getElementById("crea
 document.getElementById("creatorClose").onclick=()=>{document.getElementById("creatorSheet").style.display="none";};
 document.getElementById("creatorSheet").onclick=e=>{if(e.target.id==="creatorSheet")e.target.style.display="none";};
 document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboard.writeText("SYH2009DS");document.getElementById("copyStatus").textContent="已复制，去微信添加吧";}catch(e){document.getElementById("copyStatus").textContent="长按微信号手动复制";}};
+</script>
+
+<div id="disclaimerSheet"><div class="box">
+<button class="close" id="disclaimerClose">✕</button>
+<h2>免责声明</h2>
+<p><b>本应用为免费开源软件，仅供学习交流与价格参考，不收取任何费用。</b></p>
+<p><b>1. 价格仅供参考：</b>本应用展示的新机、二手、配件及硬件价格、涨跌幅和参考价，均整理自公开渠道与公开报道，可能存在延迟、误差或与实际成交价不一致的情况，不构成任何购买、出售、定价或投资建议。实际价格、优惠、国补资格及库存，请以购买渠道页面和商家最终确认为准。</p>
+<p><b>2. 二手价格说明：</b>二手价格为市场参考区间，受成色、版本、维修情况、电池健康、配件齐全程度等因素影响较大，个体差异明显。交易前请自行验机并核实来源，谨防诈骗及来源不明设备；本应用不对二手交易的结果承担责任。</p>
+<p><b>3. 硬件数据说明：</b>部分硬件构成与成本数据为公开资料整理或估算值，并非厂商官方公布数据，可能与真实成本存在偏差，仅供了解参考。</p>
+<p><b>4. 第三方渠道：</b>本应用提供的京东、天猫/淘宝、拼多多、闲鱼、转转、京东拍拍及各品牌官方商城等链接，均为第三方平台。您在第三方平台的浏览、购买、售后等行为，受该平台规则约束，相关责任由您与该平台/商家自行承担，与本应用无关。</p>
+<p><b>5. 使用风险：</b>因依赖本应用信息作出购买、出售、囤货等决策而产生的盈亏或损失，由使用者自行承担。在法律允许的范围内，本应用不对数据错误、更新延迟、服务中断造成的间接损失承担责任；但本声明不排除或限制依法不能排除或限制的责任。</p>
+<p><b>6. 数据更新：</b>价格数据每日更新一次，更新时间以应用内显示的数据日期为准。数据可能随时调整，恕不另行通知。</p>
+<p><b>7. 联系方式：</b>如发现数据错误，请联系创建人孙英豪，微信：SYH2009DS，我们核实后会及时更正。</p>
+<p style="color:#9aa7bd">本声明自 2026 年 12 月 15 日起适用，创建人保留修改的权利，修改后在应用内公布即生效。</p>
+</div></div>
+<script>
+document.getElementById("disclaimerBar").onclick=()=>{document.getElementById("disclaimerSheet").style.display="block";};
+document.getElementById("disclaimerClose").onclick=()=>{document.getElementById("disclaimerSheet").style.display="none";};
+document.getElementById("disclaimerSheet").onclick=e=>{if(e.target.id==="disclaimerSheet")e.target.style.display="none";};
 </script>
 </body></html>
