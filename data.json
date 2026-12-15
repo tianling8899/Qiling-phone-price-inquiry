@@ -48,7 +48,8 @@
    "trendNote": "双12期间京东价较苹果官网便宜1003元",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "京东到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Apple",
@@ -80,7 +81,8 @@
    "trendNote": "京东价比天猫及苹果官网便宜3680元",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "京东到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -112,7 +114,8 @@
    "trendNote": "原文列明优惠800元、国补优惠500元后补贴到手价4699元。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "补贴到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -149,7 +152,8 @@
    "trendNote": "原文称直降5200元，国家补贴立减500元后到手价4799元。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "天猫到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "小米",
@@ -190,7 +194,8 @@
    "trendNote": "原文仅给出国补到手价，未述与原价的涨跌对比",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "国补到手价起",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "REDMI",
@@ -239,7 +244,8 @@
    "trendNote": "原文仅给出国补到手价，未述涨跌",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "国补到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "REDMI",
@@ -284,7 +290,8 @@
    "trendNote": "原文给出约价，未述涨跌",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "国补后到手价约",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "荣耀",
@@ -321,7 +328,8 @@
    "trendNote": "原文称国补后低至该价，未给出该配置原价对比",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "国补后到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "荣耀",
@@ -370,7 +378,8 @@
    "trendNote": "原文仅给出国补后价格，未述涨跌",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "国补后到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "一加",
@@ -419,7 +428,8 @@
    "trendNote": "国补后到手价低于首销优惠价",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "叠加国补后到手价低至",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "OPPO",
@@ -468,7 +478,8 @@
    "trendNote": "原文给出标准版售价，未述涨跌",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "vivo",
@@ -509,7 +520,8 @@
    "trendNote": "原文称短期活动可下探至6000元左右",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "定价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "iQOO",
@@ -554,7 +566,8 @@
    "trendNote": "原文仅给出建议零售价，未描述涨价或降价。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "建议零售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "三星",
@@ -603,7 +616,8 @@
    "trendNote": "原文称旗舰直降1800元，叠加政府补贴500元及满7000减1300元",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "叠加补贴后到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "三星",
@@ -652,7 +666,8 @@
    "trendNote": "原文称比原价直降1999元",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "京东实付低至",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "realme",
@@ -693,7 +708,8 @@
    "trendNote": "原文给出到手价区间，未述涨跌",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "到手价起",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Apple",
@@ -725,7 +741,8 @@
    "trendNote": "原文未提供明确涨跌趋势；二手价格和库存随时变化。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "二手售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Apple",
@@ -757,7 +774,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "爱回收严选二手售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Apple",
@@ -789,7 +807,8 @@
    "trendNote": "原文未提供明确涨跌趋势。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "二手售价（约）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Apple",
@@ -821,7 +840,8 @@
    "trendNote": "原文未提供明确涨跌趋势；另称2026年9月该容量二手成交均价约5420元。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "二手售价（区间）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Apple",
@@ -853,7 +873,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "二手参考价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Apple",
@@ -885,7 +906,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "二手参考价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -917,7 +939,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "最高回收价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -949,7 +972,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "回收区间",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -981,7 +1005,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "回收区间",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -1013,7 +1038,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "回收区间",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -1045,7 +1071,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "回收区间",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -1077,7 +1104,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "回收区间",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -1109,7 +1137,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "回收区间",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "OPPO",
@@ -1141,7 +1170,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "最高回收价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "小米",
@@ -1173,7 +1203,8 @@
    "trendNote": "原文未提供走势信息",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "最高回收价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -1205,7 +1236,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "实付价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -1237,7 +1269,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "aigo（爱国者）",
@@ -1269,7 +1302,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -1301,7 +1335,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "实付价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -1333,7 +1368,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "万利达",
@@ -1365,7 +1401,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -1397,7 +1434,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "索尼",
@@ -1429,7 +1467,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -1461,7 +1500,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -1493,7 +1533,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "国补到手价起",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -1525,7 +1566,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "国补到手价起",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -1557,7 +1599,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "官网售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -1589,7 +1632,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "官网售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -1621,7 +1665,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "官网售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Anker",
@@ -1653,7 +1698,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Belkin",
@@ -1685,7 +1731,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "官网售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "mophie",
@@ -1717,7 +1764,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "官网售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -1754,7 +1802,8 @@
    "trendNote": "2026年1月28.50美元、4月35.00美元、7月45.00美元、9月48.00美元，原文称一年4.5倍。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "48美元（2026年9月合约价）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -1791,7 +1840,8 @@
    "trendNote": "现货价由11月13日60.20美元升至12月7日62.16美元，原文称同比上涨484%。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "62.16美元（12月7日现货）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "存储",
@@ -1828,7 +1878,8 @@
    "trendNote": "合约价由2025年2月2.5美元涨至2026年11月约27美元，接近历史高位，约为低点的十倍。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "约27美元（2026年11月合约价）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "存储",
@@ -1865,7 +1916,8 @@
    "trendNote": "现货价2026年5月11日20.54美元、10月19日18.59美元、11月23日13.79美元，半年跌去三分之一，11月单月三周跌幅23.3%。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "13.79美元（11月23日现货）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -1897,7 +1949,8 @@
    "trendNote": "原文称三星向客户发出通知，四季度DRAM合约价再涨约20%。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "无公开单价；四季度DRAM合约价再涨约20%",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -1929,7 +1982,8 @@
    "trendNote": "集邦咨询统计：2026年一季度环比上涨90%～95%、二季度58%～63%、三季度13%～18%，四季度预计再涨10%～15%。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "无公开单价；2026年全年价格接近年初4倍",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存与存储",
@@ -1965,7 +2019,8 @@
    "trendNote": "Counterpoint测算：第二季度DRAM成本已超越SoC，成为旗舰机最贵的单一元器件；合计占物料成本比例由2025年第一季度13%升至2026年第三季度约43%。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "无公开组合单价；合计占物料成本约43%（2026年第三季度）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -1997,7 +2052,8 @@
    "trendNote": "原文称12月6日SK海力士宣布将于2027年停产24GB LPDDR5X；终端已出现内存降配苗头。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "无公开单价；SK海力士将于2027年停产",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -2034,7 +2090,8 @@
    "trendNote": "原文援引台湾《工商时报》称其单颗采购价已突破300美元；2nm工艺下EUV光刻步骤显著增加。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "突破300美元/颗（折合人民币约2000元）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -2071,7 +2128,8 @@
    "trendNote": "原文援引台湾《工商时报》称天玑9600 Pro单颗采购价约为216美元。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "约216美元/颗（折合人民币超1400元）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -2103,7 +2161,8 @@
    "trendNote": "Counterpoint称高通与联发科最新一代旗舰SoC售价较上一代提升约20%，2026年三季度旗舰SoC价格较上一代上涨超20%。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "无公开均价；最新一代较上一代涨约20%",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -2135,7 +2194,8 @@
    "trendNote": "Counterpoint预计2026年下半年老一代旗舰SoC平均售价将上涨7%–8%。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "无公开均价；2026年下半年ASP预计上涨7%–8%",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -2167,7 +2227,8 @@
    "trendNote": "Counterpoint预计2026年下半年中端SoC平均售价将上涨4%–5%。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "无公开均价；2026年下半年ASP预计上涨4%–5%",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -2199,7 +2260,8 @@
    "trendNote": "原文称苹果A20系列、联发科天玑9600 Pro和高通第六代骁龙8至尊版系列已转向2nm；更高的晶圆成本推动2026年第三季度旗舰SoC价格较上一代上涨超20%，该涨幅为旗舰SoC整体口径。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "无公开单价；已切换至2nm节点",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "摄像头传感器",
@@ -2236,7 +2298,8 @@
    "trendNote": "原文称高端CIS单颗价格在2026年维持18至25美元高位，交期长达20周，高端供给紧缺。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "18–25美元/颗（2026年维持高位）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -2268,7 +2331,8 @@
    "trendNote": "原文称截至12月搭载LPDDR6的机型仅小米18 Fold一款，尚无量产手机搭载完整新一代性能铁三角。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "无公开单价；仅小米18 Fold一款搭载",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "存储",
@@ -2300,7 +2364,8 @@
    "trendNote": "原文称截至12月还没有任何品牌量产搭载UFS 5.0闪存的手机，存储短缺涨价使厂商保守迭代。",
    "updatedAt": "2026-12-15T08:43:27.640Z",
    "valueLabel": "无公开单价；尚无品牌量产搭载",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -2349,7 +2414,8 @@
    "trendNote": "原文称临近年底苹果手机迎来降价，双12期间京东价低于天猫及苹果官网。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "京东到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -2381,7 +2447,8 @@
    "trendNote": "原文称iPhone Air降到了5119元，比天猫及苹果官网便宜3680元。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "京东到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -2426,7 +2493,8 @@
    "trendNote": "原文仅给出1529元起的在售价格，未描述涨价或降价。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "起售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "REDMI",
@@ -2463,7 +2531,8 @@
    "trendNote": "原文称天猫商城享国家补贴优惠、直降500元，限时到手价3789元。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "天猫限时到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "REDMI",
@@ -2504,7 +2573,8 @@
    "trendNote": "原文仅给出国补后约价，未给出原价对比或涨跌描述。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "国补后到手价（约）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "荣耀",
@@ -2549,7 +2619,8 @@
    "trendNote": "原文仅给出国补后约价，未给出原价对比或涨跌描述。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "国补后到手价（约）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "荣耀",
@@ -2594,7 +2665,8 @@
    "trendNote": "原文仅列出5999元起的价格档，未描述涨价或降价。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "起售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "小米",
@@ -2635,7 +2707,8 @@
    "trendNote": "原文仅给出国补后5499元，未给出原价对比或明确涨跌描述。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "国补后价格",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "OPPO",
@@ -2676,7 +2749,8 @@
    "trendNote": "原文仅列出售价，未描述涨价或降价。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "vivo",
@@ -2721,7 +2795,8 @@
    "trendNote": "原文仅列出7499元起，未描述涨价或降价。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "起售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "一加",
@@ -2758,7 +2833,8 @@
    "trendNote": "原文称起售价4299元，国补到手价3889元。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "国补到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "三星",
@@ -2803,7 +2879,8 @@
    "trendNote": "原文标题称旗舰直降1800元，叠加补贴与满减后到手9299元。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "三星",
@@ -2848,7 +2925,8 @@
    "trendNote": "原文称首发原价12999元，如今在京东自营降了1499元，到手11500元。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "京东自营到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "realme",
@@ -2885,7 +2963,8 @@
    "trendNote": "原文仅给出1649元起、到手1649-1949元的价格区间，未描述涨跌。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "到手价区间起价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Apple",
@@ -2917,7 +2996,8 @@
    "trendNote": "原文未提供明确涨跌趋势。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "二手售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Apple",
@@ -2949,7 +3029,8 @@
    "trendNote": "原文未提供明确涨跌趋势。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "二手售价（约）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Apple",
@@ -2981,7 +3062,8 @@
    "trendNote": "原文未提供明确涨跌趋势。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "二手售价（约）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -3013,7 +3095,8 @@
    "trendNote": "原文未提供明确涨跌趋势。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "回收参考价（最高）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -3045,7 +3128,8 @@
    "trendNote": "原文未提供明确涨跌趋势。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "回收参考价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "OPPO",
@@ -3077,7 +3161,8 @@
    "trendNote": "原文未提供明确涨跌趋势。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "回收参考价（最高）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "小米",
@@ -3109,7 +3194,8 @@
    "trendNote": "原文未提供明确涨跌趋势。",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "回收参考价（最高）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -3141,7 +3227,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "实付价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -3173,7 +3260,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "实付价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -3205,7 +3293,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "aigo",
@@ -3237,7 +3326,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -3269,7 +3359,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -3301,7 +3392,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "万利达",
@@ -3333,7 +3425,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -3365,7 +3458,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "索尼",
@@ -3397,7 +3491,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "到手价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -3429,7 +3524,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -3461,7 +3557,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "国补到手价起",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "华为",
@@ -3493,7 +3590,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "国补到手价起",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -3525,7 +3623,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "苹果",
@@ -3557,7 +3656,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "Belkin",
@@ -3589,7 +3689,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "mophie",
@@ -3621,7 +3722,8 @@
    "trendNote": "",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "售价",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -3658,7 +3760,8 @@
    "trendNote": "2026年1月28.50美元、4月35.00美元、7月45.00美元、9月48.00美元，原文称一年4.5倍",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "48.00美元/颗（2026年9月合约价）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -3695,7 +3798,8 @@
    "trendNote": "原文称12月7日现货价62.16美元，同比上涨484%，且高于11月13日的60.20美元",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "62.16美元/颗（12月7日现货价）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "存储",
@@ -3732,7 +3836,8 @@
    "trendNote": "从2025年2月2.5美元涨至2026年11月约27美元，原文称接近历史高位、约为低点的十倍",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "约27美元（2026年11月合约价，原文未注明计量单位）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "存储",
@@ -3769,7 +3874,8 @@
    "trendNote": "10月19日18.59美元、11月23日13.79美元，原文称半年跌去三分之一，11月单月三周跌幅达23.3%",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "13.79美元（11月23日现货价，原文未注明计量单位）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -3801,7 +3907,8 @@
    "trendNote": "原文称三星向客户发出通知，四季度DRAM合约价再涨约20%",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "四季度合约价再涨约20%（原文未给出绝对价格）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -3833,7 +3940,8 @@
    "trendNote": "原文称12月6日SK海力士宣布将于2027年停产24GB LPDDR5X，终端已出现内存降配苗头",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "无公开价格；2027年停产（供给收缩信号）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存/存储",
@@ -3869,7 +3977,8 @@
    "trendNote": "原文称第二季度DRAM成本已超越SoC，成为旗舰机最贵的单一元器件，相关占比从13%升至约43%",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "占旗舰机物料成本约43%（2026年第三季度，Counterpoint测算）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "内存",
@@ -3901,7 +4010,8 @@
    "trendNote": "一季度环比上涨90%～95%、二季度58%～63%、三季度13%～18%，四季度预计再涨10%～15%",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "无绝对价格；2026年价格接近年初的4倍（集邦咨询）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -3938,7 +4048,8 @@
    "trendNote": "原文引台湾《工商时报》称单颗采购价突破300美元，并称2nm制程推高SoC成本",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "突破300美元/颗，折合人民币约2000元（媒体报道估算）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -3975,7 +4086,8 @@
    "trendNote": "原文在2nm SoC成本上涨背景下引报道给出约216美元单颗采购价，未给出上一代对比价",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "约216美元/颗，折合人民币超1400元（媒体报道估算）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -4007,7 +4119,8 @@
    "trendNote": "原文称晶圆成本上涨、芯片复杂度提升及向2nm切换推动涨价，2026年第三季度旗舰SoC价格较上一代上涨超20%",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "较上一代涨价约20%（Counterpoint，原文未给出绝对价格）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -4039,7 +4152,8 @@
    "trendNote": "原文称芯片厂商正通过提价保障利润，预计上一代旗舰SoC的ASP上涨7%-8%",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "预计2026年下半年ASP上涨7%–8%（Counterpoint预计）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "处理器",
@@ -4071,7 +4185,8 @@
    "trendNote": "原文预计2026年下半年中端SoC的ASP上涨4%-5%",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "预计2026年下半年ASP上涨4%–5%（Counterpoint预计）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "摄像头传感器",
@@ -4108,7 +4223,8 @@
    "trendNote": "原文称高端CIS单颗价格在2026年维持18至25美元高位，交期长达20周",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "18–25美元/颗（2026年维持高位，研报估算）",
-   "watched": false
+   "watched": false,
+   "deviceType": "phone"
   },
   {
    "brand": "存储",
@@ -4140,6 +4256,799 @@
    "trendNote": "原文称200美元以下机型物料成本增量几乎全部来自存储，400～600美元中端机型存储占比达40%，厂商已压缩入门级备货并调整产品组合",
    "updatedAt": "2026-12-15T09:40:23.396Z",
    "valueLabel": "200美元以下机型物料成本同比+70%；400–600美元中端机型+52%（二季度，Counterpoint测算）",
+   "watched": false,
+   "deviceType": "phone"
+  },
+  {
+   "brand": "联想",
+   "category": "new",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 11149
+    }
+   ],
+   "id": 118,
+   "isEstimate": false,
+   "name": "拯救者 R9000P 2025",
+   "note": "ZOL参考报价",
+   "prevPrice": null,
+   "price": 11149,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月",
+   "sourceName": "detail.zol.com.cn",
+   "sourceUrl": "https://detail.zol.com.cn/notebook/index2159167.shtml",
+   "spec": "Ryzen 9 8945HX/32GB/1TB/RTX 5070",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "ZOL参考报价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "联想",
+   "category": "new",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 13499
+    }
+   ],
+   "id": 119,
+   "isEstimate": false,
+   "name": "拯救者 Y9000P 2025",
+   "note": "ZOL参考报价",
+   "prevPrice": null,
+   "price": 13499,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月",
+   "sourceName": "detail.zol.com.cn",
+   "sourceUrl": "https://detail.zol.com.cn/notebook/index2159167.shtml",
+   "spec": "Ultra 9 275HX/32GB/1TB/RTX 5070",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "ZOL参考报价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "华硕",
+   "category": "new",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 9449
+    }
+   ],
+   "id": 120,
+   "isEstimate": false,
+   "name": "天选6 Pro 酷睿版",
+   "note": "ZOL参考报价",
+   "prevPrice": null,
+   "price": 9449,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月",
+   "sourceName": "detail.zol.com.cn",
+   "sourceUrl": "https://detail.zol.com.cn/notebook/index2159167.shtml",
+   "spec": "U7-255HX/16GB/1TB/RTX 5060",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "ZOL参考报价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "华硕",
+   "category": "new",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 8999
+    }
+   ],
+   "id": 121,
+   "isEstimate": false,
+   "name": "天选5 Pro",
+   "note": "天猫价，参考报价10499元",
+   "prevPrice": null,
+   "price": 8999,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "参考报价",
+   "refPrice": 10499,
+   "sourceDate": "2026年12月",
+   "sourceName": "detail.zol.com.cn",
+   "sourceUrl": "https://detail.zol.com.cn/notebook/index1975420.shtml",
+   "spec": "i9-14900HX/16GB/1TB/RTX 4070",
+   "targetPrice": null,
+   "trend": "down",
+   "trendNote": "天猫价，参考报价10499元",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "苹果",
+   "category": "new",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 9999
+    }
+   ],
+   "id": 122,
+   "isEstimate": false,
+   "name": "MacBook Air 15 2026",
+   "note": "京东价",
+   "prevPrice": null,
+   "price": 9999,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月",
+   "sourceName": "detail.zol.com.cn",
+   "sourceUrl": "https://detail.zol.com.cn/notebook/index2159167.shtml",
+   "spec": "M5/16GB/512GB",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "京东价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "苹果",
+   "category": "new",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 7899
+    }
+   ],
+   "id": 123,
+   "isEstimate": false,
+   "name": "MacBook Air 13 2025",
+   "note": "京东价",
+   "prevPrice": null,
+   "price": 7899,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "参考报价",
+   "refPrice": 9499,
+   "sourceDate": "2026年12月",
+   "sourceName": "detail.zol.com.cn",
+   "sourceUrl": "https://detail.zol.com.cn/notebook/index2122627.shtml",
+   "spec": "M4/16GB/512GB",
+   "targetPrice": null,
+   "trend": "down",
+   "trendNote": "京东价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "联想",
+   "category": "new",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 4699
+    }
+   ],
+   "id": 124,
+   "isEstimate": false,
+   "name": "小新 Air 15 2026",
+   "note": "ZOL参考报价",
+   "prevPrice": null,
+   "price": 4699,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月",
+   "sourceName": "detail.zol.com.cn",
+   "sourceUrl": "https://detail.zol.com.cn/notebook/index2138332.shtml",
+   "spec": "酷睿5 320/16GB/512GB",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "ZOL参考报价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "荣耀",
+   "category": "new",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 4849
+    }
+   ],
+   "id": 125,
+   "isEstimate": false,
+   "name": "笔记本 X14 2026 战斗版",
+   "note": "京东价",
+   "prevPrice": null,
+   "price": 4849,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月9日",
+   "sourceName": "detail.zol.com.cn",
+   "sourceUrl": "https://detail.zol.com.cn/notebook/index2138332.shtml",
+   "spec": "Core5 320/16GB/512GB",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "京东价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "英伟达",
+   "category": "used",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 2828
+    }
+   ],
+   "id": 126,
+   "isEstimate": false,
+   "name": "RTX 4060 拆机显卡",
+   "note": "9.8新拆机参考价，行情每日浮动，下单前确认",
+   "prevPrice": null,
+   "price": 2828,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月",
+   "sourceName": "enetn.com",
+   "sourceUrl": "https://www.enetn.com/shop/3245.html",
+   "spec": "8GB 二手拆机",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "9.8新拆机参考价，行情每日浮动，下单前确认",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "英伟达",
+   "category": "used",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 3299
+    }
+   ],
+   "id": 127,
+   "isEstimate": false,
+   "name": "RTX 4060 Ti 拆机显卡",
+   "note": "9.8新拆机参考价，行情每日浮动",
+   "prevPrice": null,
+   "price": 3299,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月",
+   "sourceName": "enetn.com",
+   "sourceUrl": "https://www.enetn.com/shop/3245.html",
+   "spec": "8GB 二手拆机",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "9.8新拆机参考价，行情每日浮动",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "英伟达",
+   "category": "used",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 660
+    }
+   ],
+   "id": 128,
+   "isEstimate": false,
+   "name": "RTX 2070M 魔改卡",
+   "note": "魔改卡无官方驱动/质保风险，慎入",
+   "prevPrice": null,
+   "price": 660,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年9月",
+   "sourceName": "post.smzdm.com",
+   "sourceUrl": "https://post.smzdm.com/p/az8635on/",
+   "spec": "8GB 笔记本芯片魔改",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "魔改卡无官方驱动/质保风险，慎入",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "英伟达",
+   "category": "used",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 1100
+    }
+   ],
+   "id": 129,
+   "isEstimate": false,
+   "name": "RTX 4060M 魔改卡",
+   "note": "两月涨约100元，魔改卡风险自担",
+   "prevPrice": null,
+   "price": 1100,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "此前均价",
+   "refPrice": 1000,
+   "sourceDate": "2026年10月",
+   "sourceName": "post.smzdm.com",
+   "sourceUrl": "https://post.smzdm.com/p/az8635on/",
+   "spec": "8GB 笔记本芯片魔改",
+   "targetPrice": null,
+   "trend": "up",
+   "trendNote": "两月涨约100元，魔改卡风险自担",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "罗技",
+   "category": "accessory",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 503
+    }
+   ],
+   "id": 130,
+   "isEstimate": false,
+   "name": "GPW3 无线游戏鼠标",
+   "note": "百亿补贴叠加到手价，核对国行质保",
+   "prevPrice": null,
+   "price": 503,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "原价",
+   "refPrice": 1299,
+   "sourceDate": "2026年12月2日",
+   "sourceName": "geekfan.net",
+   "sourceUrl": "https://www.geekfan.net/news/1202358350.html",
+   "spec": "PRO X SUPERLIGHT 2",
+   "targetPrice": null,
+   "trend": "down",
+   "trendNote": "百亿补贴叠加到手价，核对国行质保",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "罗技",
+   "category": "accessory",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 730
+    }
+   ],
+   "id": 131,
+   "isEstimate": false,
+   "name": "GPW5 雪豹无线鼠标",
+   "note": "叠加优惠到手低至730.27元",
+   "prevPrice": null,
+   "price": 730,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "原价",
+   "refPrice": 1699,
+   "sourceDate": "2026年12月2日",
+   "sourceName": "geekfan.net",
+   "sourceUrl": "https://www.geekfan.net/news/1202358351.html",
+   "spec": "PRO X2 SUPERSTRIKE",
+   "targetPrice": null,
+   "trend": "down",
+   "trendNote": "叠加优惠到手低至730.27元",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "罗技",
+   "category": "accessory",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 130
+    }
+   ],
+   "id": 132,
+   "isEstimate": false,
+   "name": "K828 机械键盘",
+   "note": "叠加优惠实付约129.63元",
+   "prevPrice": null,
+   "price": 130,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "京东活动价",
+   "refPrice": 149,
+   "sourceDate": "2026年12月12日",
+   "sourceName": "diy.zol.com.cn",
+   "sourceUrl": "https://diy.zol.com.cn/1282/12828180.html",
+   "spec": "98配列 线性晶石轴",
+   "targetPrice": null,
+   "trend": "down",
+   "trendNote": "叠加优惠实付约129.63元",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "罗技",
+   "category": "accessory",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 1099
+    }
+   ],
+   "id": 133,
+   "isEstimate": false,
+   "name": "G502 X PLUS 无线鼠标",
+   "note": "同价位对比到手价",
+   "prevPrice": null,
+   "price": 1099,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月1日",
+   "sourceName": "geekfan.net",
+   "sourceUrl": "https://www.geekfan.net/news/1201350564.html",
+   "spec": "13自定义按键 RGB",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "同价位对比到手价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "华硕",
+   "category": "hardware",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 4567
+    }
+   ],
+   "id": 134,
+   "isEstimate": false,
+   "name": "RTX 5060 Ti DUAL 显卡",
+   "note": "双十二当前价，支持个人送保",
+   "prevPrice": null,
+   "price": 4567,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "2025年初约价",
+   "refPrice": 3500,
+   "sourceDate": "2026年12月11日",
+   "sourceName": "gamersky.com",
+   "sourceUrl": "https://www.gamersky.com/hardware/202612/2266151_8.shtml",
+   "spec": "8GB",
+   "targetPrice": null,
+   "trend": "up",
+   "trendNote": "双十二当前价，支持个人送保",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "华硕",
+   "category": "hardware",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 9045
+    }
+   ],
+   "id": 135,
+   "isEstimate": false,
+   "name": "TUF RTX 5070 显卡",
+   "note": "双十二当前售价",
+   "prevPrice": null,
+   "price": 9045,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "2025年初约价",
+   "refPrice": 4500,
+   "sourceDate": "2026年12月11日",
+   "sourceName": "gamersky.com",
+   "sourceUrl": "https://www.gamersky.com/hardware/202612/2266151_8.shtml",
+   "spec": "12GB",
+   "targetPrice": null,
+   "trend": "up",
+   "trendNote": "双十二当前售价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "技嘉",
+   "category": "hardware",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 7149
+    }
+   ],
+   "id": 136,
+   "isEstimate": false,
+   "name": "RTX 5070 猎鹰 OC 显卡",
+   "note": "拼多多百亿补贴参考到手价",
+   "prevPrice": null,
+   "price": 7149,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "2025年初约价",
+   "refPrice": 4500,
+   "sourceDate": "2026年12月11日",
+   "sourceName": "gamersky.com",
+   "sourceUrl": "https://www.gamersky.com/hardware/202612/2265961_3.shtml",
+   "spec": "12GB",
+   "targetPrice": null,
+   "trend": "up",
+   "trendNote": "拼多多百亿补贴参考到手价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "技嘉",
+   "category": "hardware",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 3799
+    }
+   ],
+   "id": 137,
+   "isEstimate": false,
+   "name": "RTX 5060 Ti 风魔 MAX OC",
+   "note": "配置表售价",
+   "prevPrice": null,
+   "price": 3799,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月11日",
+   "sourceName": "gamersky.com",
+   "sourceUrl": "https://www.gamersky.com/hardware/202612/2265961_3.shtml",
+   "spec": "8GB",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "配置表售价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "华硕",
+   "category": "hardware",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 1449
+    }
+   ],
+   "id": 138,
+   "isEstimate": false,
+   "name": "TUF B850M-PLUS WIFI7 主板",
+   "note": "双十二当前售价",
+   "prevPrice": null,
+   "price": 1449,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月11日",
+   "sourceName": "gamersky.com",
+   "sourceUrl": "https://www.gamersky.com/hardware/202612/2266151_8.shtml",
+   "spec": "M-ATX DDR5",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "双十二当前售价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "华硕",
+   "category": "hardware",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 1229
+    }
+   ],
+   "id": 139,
+   "isEstimate": false,
+   "name": "TUF B760M-PLUS WIFI D4 主板",
+   "note": "双十二当前售价",
+   "prevPrice": null,
+   "price": 1229,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月11日",
+   "sourceName": "gamersky.com",
+   "sourceUrl": "https://www.gamersky.com/hardware/202612/2266151_8.shtml",
+   "spec": "M-ATX DDR4",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "双十二当前售价",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "技嘉",
+   "category": "hardware",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 1600
+    }
+   ],
+   "id": 140,
+   "isEstimate": false,
+   "name": "B850 AORUS ELITE X3D 主板",
+   "note": "售价1600元左右",
+   "prevPrice": null,
+   "price": 1600,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "",
+   "refPrice": null,
+   "sourceDate": "2026年12月11日",
+   "sourceName": "gamersky.com",
+   "sourceUrl": "https://www.gamersky.com/hardware/202612/2265961_3.shtml",
+   "spec": "AM5 Wi-Fi 7",
+   "targetPrice": null,
+   "trend": "flat",
+   "trendNote": "售价1600元左右",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
+   "watched": false
+  },
+  {
+   "brand": "英伟达",
+   "category": "hardware",
+   "deviceType": "computer",
+   "hardware": [],
+   "hardwareImpact": "",
+   "history": [
+    {
+     "day": "2026-12-16",
+     "price": 19000
+    }
+   ],
+   "id": 141,
+   "isEstimate": false,
+   "name": "RTX 5080 显卡行情",
+   "note": "一年多涨幅约121%",
+   "prevPrice": null,
+   "price": 19000,
+   "priceHigh": null,
+   "priceLow": null,
+   "refLabel": "2025年初约价",
+   "refPrice": 8600,
+   "sourceDate": "2026年10月29日",
+   "sourceName": "m.mydrivers.com",
+   "sourceUrl": "https://m.mydrivers.com/newsview/1161642.html",
+   "spec": "主流型号约价",
+   "targetPrice": null,
+   "trend": "up",
+   "trendNote": "一年多涨幅约121%",
+   "updatedAt": "2026-12-16T06:20:00+08:00",
+   "valueLabel": "参考价",
    "watched": false
   }
  ]
