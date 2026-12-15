@@ -1,4 +1,4 @@
-# Qiling Phone Price Inquiry
+# Qiling Digital Price Inquiry
 
 **手机价格查询（Qiling Phone Price Inquiry）** 是一款为玩机爱好者、手机发烧友和手机营业者打造的价格查询工具。
 
@@ -55,6 +55,7 @@ bash build.sh
 
 ### v1.4.3（2026-12-16）
 - 扩充：电脑模块数据由 24 条增至 52 条（新机15、二手10、配件11、硬件16），新增小米/华为/戴尔/惠普笔记本、二手 MacBook 与 ThinkPad、电竞显示器、CPU/内存/固态等，均带来源与日期。
+- 更改：应用更名为「数码价格查询」，GitHub 项目名更名为 Qiling Digital Price Inquiry（仓库地址不变，保证自动更新和下载链接不断）。
 - 更改：应用图标更换为蓝底手机价格查询新图标。
 - 扩充：手机模块数据同步扩充 28 条（新机42、二手28、配件40、硬件35），新增 Mate 80/小米17 Pro/一加16 等旗舰、二手 iPhone 15 Pro、氮化镓充电器与耳机、旗舰芯片平台机等。
 
