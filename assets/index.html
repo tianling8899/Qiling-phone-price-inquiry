@@ -63,7 +63,7 @@ button:active{opacity:.75}
 
 #disclaimerBar{margin-top:12px;background:#2a2113;border:1px solid #8a6d2f;color:#ffd98a;border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.6;cursor:pointer}
 #disclaimerBar b{color:#ffe9b0}
-#disclaimerSheet{position:fixed;inset:0;background:rgba(0,0,0,.78);display:block;z-index:40}
+#disclaimerSheet{position:fixed;inset:0;background:rgba(0,0,0,.78);display:none;z-index:40}
 #disclaimerSheet .box{position:absolute;left:0;right:0;bottom:0;max-height:88vh;overflow:auto;background:#121a2c;border-radius:22px 22px 0 0;padding:22px 18px 36px}
 #disclaimerSheet h2{margin:2px 0 10px;font-size:22px}
 #disclaimerSheet p{color:#c7d2e6;font-size:14px;line-height:1.75;margin:10px 0}
@@ -232,7 +232,7 @@ fetchLatest(false);
 document.getElementById("creatorBtn").onclick=()=>{document.getElementById("creatorSheet").style.display="block";};
 document.getElementById("creatorClose").onclick=()=>{document.getElementById("creatorSheet").style.display="none";};
 document.getElementById("creatorSheet").onclick=e=>{if(e.target.id==="creatorSheet")e.target.style.display="none";};
-document.getElementById("creatorDisclaimer").onclick=()=>{document.getElementById("creatorSheet").style.display="none";document.getElementById("disclaimerSheet").style.display="block";};
+document.getElementById("creatorDisclaimer").onclick=()=>{document.getElementById("creatorSheet").style.display="none";openDisclaimer(true);};
 document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboard.writeText("SYH2009DS");document.getElementById("copyStatus").textContent="已复制，去微信添加吧";}catch(e){document.getElementById("copyStatus").textContent="长按微信号手动复制";}};
 </script>
 
@@ -251,6 +251,9 @@ document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboar
 <div style="text-align:center;color:#9aa7bd;font-size:12px;margin-top:10px">点击同意即表示您已阅读并接受以上免责声明</div>
 </div></div>
 <script>
-document.getElementById("agreeBtn").onclick=()=>{document.getElementById("disclaimerSheet").style.display="none";};
+var disclaimerFromCreator=false;
+function openDisclaimer(fromCreator){disclaimerFromCreator=!!fromCreator;document.getElementById("agreeBtn").textContent=fromCreator?"关闭":"同意并进入";document.getElementById("disclaimerSheet").style.display="block";}
+document.getElementById("agreeBtn").onclick=()=>{if(!disclaimerFromCreator){try{localStorage.setItem("ppd_disclaimer_agreed","1");}catch(e){}}document.getElementById("disclaimerSheet").style.display="none";};
+try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}catch(e){openDisclaimer(false);}
 </script>
 </body></html>
