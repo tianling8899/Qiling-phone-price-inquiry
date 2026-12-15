@@ -14,7 +14,7 @@
 
 ## 下载安装
 
-点这里下载安卓安装包（推荐最新版 v1.4）：[手机价格查询.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/%E6%89%8B%E6%9C%BA%E4%BB%B7%E6%A0%BC%E6%9F%A5%E8%AF%A2.apk)
+点这里下载安卓安装包（推荐最新版 v1.4）：[Qiling-phone-price-v1.4.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/Qiling-phone-price-v1.4.apk)
 
 旧版 v1.1 也保留下载，可自由选择：[手机价格查询.apk (1)](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/%E6%89%8B%E6%9C%BA%E4%BB%B7%E6%A0%BC%E6%9F%A5%E8%AF%A2.apk%20%281%29)
 
