@@ -14,11 +14,13 @@
 
 ## 下载安装
 
-点这里下载安卓安装包（推荐最新版 v1.4）：[Qiling-phone-price-v1.4.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/Qiling-phone-price-v1.4.apk)
+点这里下载安卓安装包（推荐最新版 v1.4.11）：[Qiling-digital-price-v1.4.11.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/Qiling-digital-price-v1.4.11.apk)
+
+上一版 v1.4 也保留下载：[Qiling-phone-price-v1.4.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/Qiling-phone-price-v1.4.apk)
 
 旧版 v1.1 也保留下载，可自由选择：[手机价格查询.apk (1)](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/%E6%89%8B%E6%9C%BA%E4%BB%B7%E6%A0%BC%E6%9F%A5%E8%AF%A2.apk%20%281%29)
 
-下载后点开安装；提示「未知来源」或风险提醒时点允许 / 继续安装即可（自签名包，非应用商店签名）。装好后桌面应用名为「手机价格查询」，打开会自动拉取本仓库最新价格数据。
+下载后点开安装；提示「未知来源」或风险提醒时点允许 / 继续安装即可（自签名包，非应用商店签名）。装好后桌面应用名为「数码价格查询」，打开会自动拉取本仓库最新价格数据。
 
 ## 功能
 
