@@ -6,6 +6,12 @@
 - 包名 `com.maomao.phoneprice`，versionCode 2，versionName 1.1，minSdk 24，targetSdk 34，只申请 INTERNET 权限。
 - 图标为猫猫头像照片。
 
+## 下载安装
+
+点这里下载安卓安装包：[手机价格查询.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/%E6%89%8B%E6%9C%BA%E4%BB%B7%E6%A0%BC%E6%9F%A5%E8%AF%A2.apk)
+
+下载后点开安装；提示「未知来源」或风险提醒时点允许 / 继续安装即可（自签名包，非应用商店签名）。装好后桌面应用名为「手机价格查询」，打开会自动拉取本仓库最新价格数据。
+
 ## 功能
 
 - 新机 / 二手 / 配件 / 硬件四分类，搜索、品牌筛选、按涨跌幅或价格排序。
