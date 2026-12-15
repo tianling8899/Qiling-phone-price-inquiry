@@ -305,8 +305,6 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
    if(best&&bs>=2)sel.value=best.id;
    else info.innerHTML+="<br><span style='color:#ffd98a'>库里暂无完全对应机型，请手动选择最接近的机型估价。</span>";
   }
-   list.forEach(i=>{var n=(i.brand+i.name).toLowerCase().replace(/[^a-z0-9]/g,"");var s=0;for(var k=0;k<m.length-2;k++){if(n.indexOf(m.substr(k,3))>=0)s++;}if(s>bs){bs=s;best=i;}});
-   if(best&&bs>0)sel.value=best.id;}
  };
  document.getElementById("valuationClose").onclick=function(){document.getElementById("valuationSheet").style.display="none";};
  document.getElementById("valCalc").onclick=function(){

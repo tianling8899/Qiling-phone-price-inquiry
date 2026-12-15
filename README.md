@@ -9,7 +9,7 @@
 数据每天自动更新，打开即是最新行情。无论是玩机换机前摸底、收机出机时定价，还是日常盯盘看趋势，手机价格查询都让你快人一步。
 
 - 安装后应用名：**手机价格查询**
-- 包名 `com.maomao.phoneprice`，versionCode 14，versionName 1.4.8，minSdk 24，targetSdk 34，只申请 INTERNET 权限。
+- 包名 `com.maomao.phoneprice`，versionCode 15，versionName 1.4.9，minSdk 24，targetSdk 34，只申请 INTERNET 权限。
 - 图标为猫猫头像照片。
 
 ## 下载安装
@@ -52,6 +52,9 @@ bash build.sh
 - jsDelivr 对 @main 有缓存，raw 源更新更快；两个源都试、取日期较新者。
 
 ## 更新内容
+
+### v1.4.9（2026-12-16）
+- 修复：我的设备估价按钮点不开（旧匹配代码残留导致脚本报错），已清除并通过语法检查。
 
 ### v1.4.8（2026-12-16）
 - 新增：共创者姚泓宇加入创作者页（头像已上墙），共创者不再虚位以待。
