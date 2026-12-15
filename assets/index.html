@@ -86,6 +86,15 @@ button:active{opacity:.75}
 <button id="brandBtn" class="pickBtn">全部品牌 ▾</button>
 <button id="sortBtn" class="pickBtn">按涨跌幅 ▾</button>
 </div>
+<div id="pickerSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;z-index:40">
+<div style="position:absolute;left:0;right:0;bottom:0;background:#101827;border-radius:22px 22px 0 0;padding:18px 16px 26px;max-height:70vh;overflow:auto">
+<div style="width:44px;height:5px;background:#33415e;border-radius:99px;margin:0 auto 14px"></div>
+<h3 id="pickerTitle" style="margin:0 0 12px"></h3>
+<div id="pickerList" style="display:flex;flex-wrap:wrap;gap:9px"></div>
+</div></div>
+<style>.pickBtn{background:#141d31;color:#eef2f8;border:1px solid #263453;border-radius:14px;padding:13px 14px;font-weight:700;font-size:15px}
+.pickChip{padding:11px 16px;border-radius:999px;font-weight:700;background:#22304f;color:#fff;border:0}
+.pickChip.on{background:#2f6fed}</style>
 <main id="list"></main>
 <div id="sheet"><div class="box" id="sheetBox"></div></div>
 <script>
@@ -270,15 +279,6 @@ document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboar
 <div style="background:#2a2113;border:1px solid #6b5518;border-radius:12px;padding:12px;margin-top:14px;color:#ffd98a;font-size:13px"><b>估价免责声明：</b>本估价根据应用内最新回收价与您自选的损坏程度估算，<b>价格仅供参考</b>，与实际售卖/回收价格可能存在差异。不同平台、不同商家、不同时间的回收报价不一样，还可能受加价券、补贴、活动、成色验机结果等因素影响，最终价格以实际交易平台验机报价为准。本应用不对估价与实际成交价的差异承担责任。设备信息仅在本机识别用于估价，不上传。</div>
 </div></div>
 
-<div id="pickerSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;z-index:40">
-<div style="position:absolute;left:0;right:0;bottom:0;background:#101827;border-radius:22px 22px 0 0;padding:18px 16px 26px;max-height:70vh;overflow:auto">
-<div style="width:44px;height:5px;background:#33415e;border-radius:99px;margin:0 auto 14px"></div>
-<h3 id="pickerTitle" style="margin:0 0 12px"></h3>
-<div id="pickerList" style="display:flex;flex-wrap:wrap;gap:9px"></div>
-</div></div>
-<style>.pickBtn{background:#141d31;color:#eef2f8;border:1px solid #263453;border-radius:14px;padding:13px 14px;font-weight:700;font-size:15px}
-.pickChip{padding:11px 16px;border-radius:999px;font-weight:700;background:#22304f;color:#fff;border:0}
-.pickChip.on{background:#2f6fed}</style>
 
 <div id="noticeSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:36;overflow:auto">
 <div style="background:#101827;margin:24px 14px;border-radius:18px;padding:20px;line-height:1.75">
