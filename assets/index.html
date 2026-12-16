@@ -474,4 +474,22 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
  };
 })();
 </script>
+
+<div id="bottomNav" style="position:fixed;left:0;right:0;bottom:0;background:#0e1626;border-top:1px solid #24304d;display:flex;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom))">
+<button id="navHome" style="flex:1;background:#2f6fed;color:#fff;font-weight:800;font-size:16px;padding:13px;border-radius:14px;margin-right:10px">🏠 首页</button>
+<button id="navRecommend" style="flex:1;background:#1c2740;color:#cfe0ff;font-weight:800;font-size:16px;padding:13px;border-radius:14px">🐱 猫猫推荐</button>
+</div>
+<script>
+(function(){
+ var home=document.getElementById('navHome'),rec=document.getElementById('navRecommend');
+ function setTab(isHome){
+  home.style.background=isHome?'#2f6fed':'#1c2740';home.style.color=isHome?'#fff':'#cfe0ff';
+  rec.style.background=isHome?'#1c2740':'#7c5cff';rec.style.color=isHome?'#cfe0ff':'#fff';
+ }
+ home.onclick=function(){setTab(true);document.getElementById('recommendSheet').style.display='none';window.scrollTo({top:0,behavior:'smooth'});};
+ rec.onclick=function(){setTab(false);document.getElementById('recommendSheet').style.display='block';};
+ document.getElementById('recommendClose').addEventListener('click',function(){setTab(true);});
+ document.body.style.paddingBottom='96px';
+})();
+</script>
 </body></html>
