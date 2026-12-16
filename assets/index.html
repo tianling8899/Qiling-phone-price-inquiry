@@ -76,6 +76,7 @@ button:active{opacity:.75}
 html,body{overflow-y:auto;-webkit-overflow-scrolling:touch}
 .people .person{min-width:0;padding:14px 6px}.people .person img{max-width:100%}.people .pname{font-size:17px;white-space:nowrap}#creatorSheet .box{padding-bottom:120px}
 #creatorSheet .box{padding-top:64px;margin-top:0}
+#creatorSheet{overflow:auto!important}#creatorSheet .box{position:relative!important;left:auto;right:auto;bottom:auto;margin:56px 14px 110px;border-radius:22px;max-height:none!important;padding-top:20px}
 </style></head><body>
 <div id="homePage"><header>
 <div class="headTop"><h1>凌价查</h1><button id="noticeBtn" style="margin-right:8px">公告</button><button id="creatorBtn">创作者</button></div>
@@ -391,10 +392,7 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
 <script>document.documentElement.style.overflow="";document.body.style.overflow="";</script>
 
 
-<div id="bottomNav" style="position:fixed;left:0;right:0;bottom:0;background:#0e1626;border-top:1px solid #24304d;display:flex;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom))">
-<button id="navHome" style="flex:1;background:#2f6fed;color:#fff;font-weight:800;font-size:16px;padding:13px;border-radius:14px;margin-right:10px;border:0">🏠 首页</button>
-<button id="navRecommend" style="flex:1;background:#1c2740;color:#cfe0ff;font-weight:800;font-size:16px;padding:13px;border-radius:14px;border:0">🐱 猫猫推荐</button>
-</div>
+
 <script>
 (function(){
  var page=document.getElementById('recommendPage');
@@ -504,7 +502,7 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
 })();
 </script>
 
-<div id="noticeSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:90;overflow:auto">
+</div></div><div id="noticeSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:90;overflow:auto">
 <div style="background:#101827;margin:24px 14px 110px;border-radius:18px;padding:20px;line-height:1.75">
 <button class="close" id="noticeClose">✕</button>
 <h2 style="margin:0 0 4px">📢 公告栏</h2>
@@ -513,4 +511,31 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
 <div id="noticeHistory" style="margin-top:18px"><b>历史版本更新</b><div class="sub">点开任意版本查看该版更新内容</div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.5</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">数据大扩充至 3119 条，全部价格每天自动更新同步所有用户。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.11</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增公告栏，修复首页列表显示。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.10</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">设备估价先征得同意，自制选择样式。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.8</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">共创者姚泓宇加入创作者页。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.7</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">二手回收价加入全品牌机型。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.4</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增我的设备估价。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.2</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增电脑查询模块。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">免责声明进入时先弹全文，同意后使用。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.3</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增免责声明。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.2</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增创作者页。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.0</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">首版发布：新机、二手、配件、硬件四大板块。</div></div></div>
 <button id="noticeOk" style="width:100%;background:#2f6fed;color:#fff;font-weight:800;font-size:16px;padding:14px;border-radius:14px;border:0;margin-top:18px">知道了</button>
 </div></div>
+<div id="bottomNav" style="position:fixed;left:0;right:0;bottom:0;background:#0e1626;border-top:1px solid #24304d;display:flex;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom))">
+<button id="navHome" style="flex:1;background:#2f6fed;color:#fff;font-weight:800;font-size:16px;padding:13px;border-radius:14px;margin-right:10px;border:0">🏠 首页</button>
+<button id="navRecommend" style="flex:1;background:#1c2740;color:#cfe0ff;font-weight:800;font-size:16px;padding:13px;border-radius:14px;border:0">🐱 猫猫推荐</button>
+</div>
+<script>
+document.addEventListener('click',function(e){
+ var id=e.target&&e.target.id;
+ if(id==='navHome'||id==='navRecommend'){
+  var isHome=id==='navHome';
+  document.getElementById('homePage').style.display=isHome?'block':'none';
+  document.getElementById('recommendPage').style.display=isHome?'none':'block';
+  var home=document.getElementById('navHome'),rec=document.getElementById('navRecommend');
+  home.style.background=isHome?'#2f6fed':'#1c2740';home.style.color=isHome?'#fff':'#cfe0ff';
+  rec.style.background=isHome?'#1c2740':'#7c5cff';rec.style.color=isHome?'#cfe0ff':'#fff';
+  document.body.style.overflow='';window.scrollTo(0,0);
+ }
+ if(id==='noticeBtn'){
+  var n=document.getElementById('noticeSheet');n.style.display='block';document.body.style.overflow='hidden';
+ }
+ if(id==='noticeClose'||id==='noticeOk'){
+  document.getElementById('noticeSheet').style.display='none';document.body.style.overflow='';
+  try{localStorage.setItem('ppd_notice_v16','1');}catch(err){}
+ }
+ var hv=e.target&&e.target.closest?e.target.closest('.histVer'):null;
+ if(hv){var b=hv.querySelector('.histBody');if(b)b.style.display=b.style.display==='none'?'block':'none';}
+});
+</script>
 </body></html>
