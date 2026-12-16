@@ -73,7 +73,7 @@ button:active{opacity:.75}
 .devices button{flex:1;padding:12px;font-size:16px;font-weight:700;background:#141d31;border:1px solid #263453}
 .devices button.on{background:#2f6fed;color:#fff;border-color:#2f6fed}
 #homePage .row{display:flex;gap:10px}#homePage .row button{flex:1;padding:14px;font-size:16px;font-weight:700;border-radius:14px}
-html,body{overflow-y:auto!important;-webkit-overflow-scrolling:touch}
+html,body{overflow-y:auto;-webkit-overflow-scrolling:touch}
 </style></head><body>
 <div id="homePage"><header>
 <div class="headTop"><h1>凌价查</h1><button id="noticeBtn" style="margin-right:8px">公告</button><button id="creatorBtn">创作者</button></div>
@@ -458,7 +458,9 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
   var hits=GROUPS.filter(function(g){return g.keys.some(function(k){return req.indexOf(k)>=0;});});
   var all=(typeof DATA!=='undefined'&&DATA.items)||[];
   var used={};all.forEach(function(i){if(i.category==='used')used[i.brand+i.name]=i.price;});
+  var brandPref=['华为','小米','苹果','Apple','iPhone','荣耀','OPPO','vivo','一加','三星','realme','红米','REDMI','iQOO'].filter(function(b){return req.toLowerCase().indexOf(b.toLowerCase())>=0;});
   var items=all.filter(function(i){return (i.deviceType||'phone')===dev&&i.category===cat&&i.price>0&&i.price<=budget;});
+  var seen={};items=items.filter(function(i){var k=(i.brand+i.name).toLowerCase().replace(/\s/g,'');if(seen[k])return false;seen[k]=1;return true;});
   items.forEach(function(i){
    var s=0,reasons=[];
    var ratio=budget>90000?0.5:i.price/budget;
@@ -467,15 +469,19 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
    var recP=used[i.brand+i.name];
    if(recP&&cat==='new'){var keep=recP/i.price;s+=keep*40;if(keep>0.45)reasons.push('回收价高、保值');}
    var text=(i.name+' '+(i.spec||'')+' '+(i.note||'')+' '+JSON.stringify(i.hardware||[]));
-   hits.forEach(function(g){var c=g.kw.filter(function(k){return text.indexOf(k)>=0;}).length;if(c>0){s+=c*10;reasons.push('符合「'+g.label+'」');}});
+   hits.forEach(function(g){var c=g.kw.filter(function(k){return text.indexOf(k)>=0;}).length;if(c>0){s+=c*12;reasons.push('符合「'+g.label+'」');}});
+   if(brandPref.length&&brandPref.some(function(b){return (i.brand+i.name).toLowerCase().indexOf(b.toLowerCase())>=0;})){s+=35;reasons.push('你偏好的品牌');}
+   var stor=(i.spec||'').match(/(\d+)GB\+(\d+)GB/);if(stor){var rom=+stor[2];if(rom>=512){s+=10;reasons.push('大存储 '+rom+'GB');}else if(rom>=256)s+=5;}
+   if(i.trend==='down'){s+=6;reasons.push('近期在降价');}
+   if(/焕新|官翻|翻新/.test(i.name))s-=15;
    if(budget<90000&&i.price<budget*0.7)reasons.push('预算内价格实惠');
    i._score=s;i._reasons=reasons;
   });
   items.sort(function(a,b){return b._score-a._score;});
   var top=items.slice(0,5),box=document.getElementById('recResult');
   if(!top.length){box.innerHTML='<div class="sub">这个预算下暂时没有合适的，试试把预算填高一点。</div>';return;}
-  box.innerHTML='<b>猫猫为你推荐</b>'+top.map(function(i,idx){
-   return '<div style="background:#141d31;border:1px solid #263453;border-radius:16px;padding:16px;margin-top:12px"><b style="font-size:17px">'+(idx+1)+'. '+i.brand+' '+i.name+'</b> <span style="color:#78c8ff;font-weight:800">¥'+i.price+'</span><div class="sub" style="margin-top:6px">'+(i.spec||'')+(i._reasons.length?' · '+i._reasons.join('、'):'')+'</div></div>';
+  box.innerHTML='<b>猫猫为你推荐</b><div class="sub">点任意一款查看详情和购买渠道</div>'+top.map(function(i,idx){
+   var disp=i.name.toLowerCase().indexOf(i.brand.toLowerCase())===0?i.name:i.brand+' '+i.name;return '<div onclick="openItem('+i.id+')" style="background:#141d31;border:1px solid #263453;border-radius:16px;padding:16px;margin-top:12px;cursor:pointer"><b style="font-size:17px">'+(idx+1)+'. '+disp+'</b> <span style="color:#78c8ff;font-weight:800">¥'+i.price+'</span><div class="sub" style="margin-top:6px">'+(i.spec||'')+(i._reasons.length?' · '+i._reasons.join('、'):'')+'</div></div>';
   }).join('');
  };
 })();
