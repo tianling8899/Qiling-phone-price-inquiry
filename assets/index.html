@@ -284,7 +284,7 @@ document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboar
 <div style="background:#101827;margin:24px 14px;border-radius:18px;padding:20px;line-height:1.75">
 <button class="close" id="noticeClose">✕</button>
 <h2 style="margin:0 0 4px">📢 公告栏</h2>
-<div class="sub">最新版本 v1.4.12 · 2026-12-16 更新播报</div>
+<div class="sub">最新版本 v1.5 · 2026-12-16 更新播报</div>
 <div style="margin-top:12px"><div style="margin-top:8px">· 数据大扩充：新增 1820 条，总数据 1299 → 3119 条。手机新机 386 条、配件 546 条（耳机/平板/手表/手环/充电器/充电宝）、电脑新机 159 条、配件 154 条、硬件 699 条（显卡/主板/固态/内存/显示器/CPU）；来源为中关村在线产品库参考价（2026-12-16），实际售价以渠道为准。手机硬件（芯片等）无人民币公开售价，未编造添加。</div><div style="margin-top:8px">· 公告栏同步播报本次扩充（只弹一次）。</div><div style="margin-top:8px">· 修复：创作者等弹窗打开时主界面还能滑动的问题，弹窗打开时锁定背景滚动；创作者页英文名更正为 Qiling Digital Price Inquiry。</div></div>
 <div id="noticeHistory"><h3 style="margin:22px 0 4px">历史版本更新</h3>
 <div class="sub">点开任意版本查看该版更新内容</div>
@@ -293,7 +293,7 @@ document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboar
 </div></div>
 <script>
 (function(){
- var KEY="ppd_notice_v1412";
+ var KEY="ppd_notice_v15";
  function show(withHistory){document.getElementById("noticeHistory").style.display=withHistory?"block":"none";document.getElementById("noticeSheet").style.display="block";}
  function hide(){document.getElementById("noticeSheet").style.display="none";try{localStorage.setItem(KEY,"1");}catch(e){}}
  document.getElementById("noticeBtn").onclick=function(){show(true);};
@@ -322,7 +322,7 @@ document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboar
 <script>
 var disclaimerFromCreator=false;
 function openDisclaimer(fromCreator){disclaimerFromCreator=!!fromCreator;document.getElementById("agreeBtn").textContent=fromCreator?"关闭":"同意并进入";document.getElementById("disclaimerSheet").style.display="block";}
-document.getElementById("agreeBtn").onclick=()=>{if(!disclaimerFromCreator){try{localStorage.setItem("ppd_disclaimer_agreed","1");if(!localStorage.getItem("ppd_notice_v1412"))setTimeout(()=>{document.getElementById("noticeHistory").style.display="none";document.getElementById("noticeSheet").style.display="block";},500);}catch(e){}}document.getElementById("disclaimerSheet").style.display="none";};
+document.getElementById("agreeBtn").onclick=()=>{if(!disclaimerFromCreator){try{localStorage.setItem("ppd_disclaimer_agreed","1");if(!localStorage.getItem("ppd_notice_v15"))setTimeout(()=>{document.getElementById("noticeHistory").style.display="none";document.getElementById("noticeSheet").style.display="block";},500);}catch(e){}}document.getElementById("disclaimerSheet").style.display="none";};
 try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}catch(e){openDisclaimer(false);}
 </script>
 
