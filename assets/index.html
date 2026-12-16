@@ -73,6 +73,7 @@ button:active{opacity:.75}
 .devices button{flex:1;padding:12px;font-size:16px;font-weight:700;background:#141d31;border:1px solid #263453}
 .devices button.on{background:#2f6fed;color:#fff;border-color:#2f6fed}
 #homePage .row{display:flex;gap:10px}#homePage .row button{flex:1;padding:14px;font-size:16px;font-weight:700;border-radius:14px}
+html,body{overflow-y:auto!important;-webkit-overflow-scrolling:touch}
 </style></head><body>
 <div id="homePage"><header>
 <div class="headTop"><h1>凌价查</h1><button id="noticeBtn" style="margin-right:8px">公告</button><button id="creatorBtn">创作者</button></div>
@@ -406,19 +407,7 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
 })();
 </script>
 
-<script>
-(function(){
- var ids=["sheet","creatorSheet","disclaimerSheet","valuationSheet","noticeSheet","pickerSheet"];
- function sync(){
-  var open=ids.some(function(id){var el=document.getElementById(id);return el&&el.style.display==="block";});
-  var v=open?"hidden":"";
-  if(document.body.style.overflow!==v)document.body.style.overflow=v;
- }
- var obs=new MutationObserver(sync);
- ids.forEach(function(id){var el=document.getElementById(id);if(el)obs.observe(el,{attributes:true,attributeFilter:["style"]});});
- sync();
-})();
-</script>
+<script>document.documentElement.style.overflow="";document.body.style.overflow="";</script>
 
 
 <div id="bottomNav" style="position:fixed;left:0;right:0;bottom:0;background:#0e1626;border-top:1px solid #24304d;display:flex;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom))">
