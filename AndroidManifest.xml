@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.maomao.phoneprice"
-    android:versionCode="18"
-    android:versionName="1.5">
+    android:versionCode="19"
+    android:versionName="1.6">
     <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34" />
     <uses-permission android:name="android.permission.INTERNET" />
     <application
-        android:label="数码价格查询"
+        android:label="凌价查"
         android:icon="@mipmap/ic_launcher"
         android:usesCleartextTraffic="false"
         android:theme="@android:style/Theme.Material.NoActionBar">
