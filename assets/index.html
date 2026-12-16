@@ -284,7 +284,7 @@ document.getElementById("copyWx").onclick=async()=>{try{await navigator.clipboar
 </div></div>
 
 
-<div id="noticeSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:36;overflow:auto">
+</div></div><div id="noticeSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:90;overflow:auto">
 <div style="background:#101827;margin:24px 14px;border-radius:18px;padding:20px;line-height:1.75">
 <button class="close" id="noticeClose">✕</button>
 <h2 style="margin:0 0 4px">📢 公告栏</h2>
@@ -493,7 +493,7 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
  var notice=document.getElementById('noticeSheet');
  document.getElementById('noticeBtn').onclick=function(){
   var h=document.getElementById('noticeHistory');if(h)h.style.display='block';
-  notice.style.display='block';lock(true);
+  notice.style.display='block';lock(true);setTimeout(function(){if(getComputedStyle(notice).display==='none')lock(false);},300);
  };
  ['noticeClose','noticeOk'].forEach(function(id){var b=document.getElementById(id);if(b)b.onclick=function(){notice.style.display='none';lock(false);try{localStorage.setItem('ppd_notice_v16','1');}catch(e){}};});
  var creator=document.getElementById('creatorSheet');
