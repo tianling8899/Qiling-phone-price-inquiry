@@ -72,12 +72,13 @@ button:active{opacity:.75}
 .devices{display:flex;gap:8px;padding:12px 16px 0}
 .devices button{flex:1;padding:12px;font-size:16px;font-weight:700;background:#141d31;border:1px solid #263453}
 .devices button.on{background:#2f6fed;color:#fff;border-color:#2f6fed}
+#homePage .row{display:flex;gap:10px}#homePage .row button{flex:1;padding:14px;font-size:16px;font-weight:700;border-radius:14px}
 </style></head><body>
-<header>
+<div id="homePage"><header>
 <div class="headTop"><h1>凌价查</h1><button id="noticeBtn" style="margin-right:8px">公告</button><button id="creatorBtn">创作者</button></div>
 <div class="sub">数据日期：<span id="dataDate">2026-12-15</span> · 打开自动更新，实时价点购买渠道看</div>
 <div class="sub" style="background:#141d31;border:1px solid #263453;border-radius:12px;padding:10px 12px;margin-top:10px">📅 <b style="color:#eef2f8">更新规则：</b>全部价格（新机/二手/配件/硬件，含扩充数据）每天自动更新：上午刷新价格，约 11:44 同步到所有用户的应用；在此之前打开，显示的是前一天的价格。点「刷新价格」可手动拉取已同步的最新数据。</div>
-<div class="row"><button id="refreshBtn">刷新价格</button><button id="recommendBtn" style="background:#7c5cff;color:#fff">🐱 猫猫推荐</button><button id="valuationBtn" style="background:#f5a623;color:#1a1200">📱 我的设备估价</button><span id="status"></span></div>
+<div class="row"><button id="refreshBtn">刷新价格</button><button id="valuationBtn" style="background:#f5a623;color:#1a1200">📱 我的设备估价</button></div><div id="status" class="sub" style="margin-top:8px"></div>
 </header>
 <div class="devices" id="devices"><button data-d="phone" class="on">📱 手机</button><button data-d="computer">💻 电脑</button></div>
 <nav class="tabs" id="tabs"></nav>
@@ -95,7 +96,7 @@ button:active{opacity:.75}
 <style>.pickBtn{background:#141d31;color:#eef2f8;border:1px solid #263453;border-radius:14px;padding:13px 14px;font-weight:700;font-size:15px}
 .pickChip{padding:11px 16px;border-radius:999px;font-weight:700;background:#22304f;color:#fff;border:0}
 .pickChip.on{background:#2f6fed}</style>
-<main id="list"></main>
+<main id="list"></main></div><div id="recommendPage" style="display:none;padding:18px 16px 110px"></div>
 <div id="sheet"><div class="box" id="sheetBox"></div></div>
 <script>
 const DATA_URLS=[
@@ -407,7 +408,7 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
 
 <script>
 (function(){
- var ids=["sheet","creatorSheet","disclaimerSheet","valuationSheet","noticeSheet","pickerSheet","recommendSheet"];
+ var ids=["sheet","creatorSheet","disclaimerSheet","valuationSheet","noticeSheet","pickerSheet"];
  function sync(){
   var open=ids.some(function(id){var el=document.getElementById(id);return el&&el.style.display==="block";});
   document.body.style.overflow=open?"hidden":"";
@@ -417,79 +418,75 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
 })();
 </script>
 
-<div id="recommendSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:37;overflow:auto">
-<div style="background:#101827;margin:24px 14px;border-radius:18px;padding:20px;line-height:1.7">
-<button class="close" id="recommendClose">✕</button>
-<h2 style="margin:0 0 4px">🐱 猫猫推荐</h2>
-<div class="sub">选预算和要求，从全部价格数据里为你挑合适的</div>
-<div style="margin-top:14px"><b>类型</b><div id="recType" style="margin-top:8px"></div></div>
-<div style="margin-top:14px"><b>预算</b><div id="recBudget" style="margin-top:8px"></div></div>
-<div style="margin-top:14px"><b>用途</b><div id="recUse" style="margin-top:8px"></div></div>
-<button id="recGo" style="width:100%;background:#7c5cff;color:#fff;font-weight:800;font-size:16px;padding:14px;margin-top:18px">为我推荐</button>
-<div id="recResult" style="margin-top:16px"></div>
-<div class="sub" style="margin-top:12px">推荐基于应用内价格与回收价数据综合打分，仅供参考，实际售价以渠道为准。</div>
-</div></div>
+
+<div id="bottomNav" style="position:fixed;left:0;right:0;bottom:0;background:#0e1626;border-top:1px solid #24304d;display:flex;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom))">
+<button id="navHome" style="flex:1;background:#2f6fed;color:#fff;font-weight:800;font-size:16px;padding:13px;border-radius:14px;margin-right:10px;border:0">🏠 首页</button>
+<button id="navRecommend" style="flex:1;background:#1c2740;color:#cfe0ff;font-weight:800;font-size:16px;padding:13px;border-radius:14px;border:0">🐱 猫猫推荐</button>
+</div>
 <script>
 (function(){
- var sel={type:'phone-new',budget:3000,use:'value'};
- var groups={recType:[['phone-new','手机新机'],['phone-used','手机二手'],['computer-new','电脑新机'],['phone-accessory','配件']],
- recBudget:[[1500,'1500以内'],[2500,'2500以内'],[3500,'3500以内'],[5000,'5000以内'],[8000,'8000以内'],[999999,'不限']],
- recUse:[['value','性价比'],['photo','拍照'],['game','打游戏'],['battery','续航'],['business','商务'],['parents','给爸妈']],};
- function chips(id,key){
-  var box=document.getElementById(id);box.innerHTML='';
-  groups[id].forEach(function(o){
-   var b=document.createElement('button');b.textContent=o[1];
-   b.style.cssText='margin:0 8px 8px 0;padding:9px 16px;border-radius:999px;'+(sel[key]===o[0]?'background:#7c5cff;color:#fff;font-weight:700':'background:#1c2740;color:#cfe0ff');
-   b.onclick=function(){sel[key]=o[0];chips(id,key);};
-   box.appendChild(b);
-  });
+ var page=document.getElementById('recommendPage');
+ page.innerHTML='<h1 style="margin:6px 0 4px">🐱 猫猫推荐</h1>'
+ +'<div class="sub">告诉猫猫你的预算和要求，猫猫从全部价格数据里为你挑</div>'
+ +'<div style="margin-top:20px"><b>你的预算（元）</b><input id="recBudgetInput" type="text" inputmode="numeric" placeholder="比如 3000、3千、1万" style="width:100%;box-sizing:border-box;margin-top:10px;background:#141d31;border:1px solid #263453;color:#eef2f8;border-radius:14px;padding:15px;font-size:16px"></div>'
+ +'<div style="margin-top:18px"><b>你的要求</b><textarea id="recReqInput" rows="4" placeholder="比如：想买个拍照好、续航强的手机；或者给爸妈用的大屏手机；或者打游戏的二手手机；或者办公用的笔记本电脑" style="width:100%;box-sizing:border-box;margin-top:10px;background:#141d31;border:1px solid #263453;color:#eef2f8;border-radius:14px;padding:15px;font-size:16px;line-height:1.6"></textarea></div>'
+ +'<button id="recGo" style="width:100%;background:#7c5cff;color:#fff;font-weight:800;font-size:17px;padding:16px;border-radius:16px;border:0;margin-top:20px">让猫猫推荐</button>'
+ +'<div id="recResult" style="margin-top:18px"></div>'
+ +'<div class="sub" style="margin-top:14px">推荐基于应用内价格与回收价数据综合打分，仅供参考，实际售价以渠道为准。</div>';
+ var home=document.getElementById('navHome'),rec=document.getElementById('navRecommend');
+ function show(isHome){
+  document.getElementById('homePage').style.display=isHome?'block':'none';
+  page.style.display=isHome?'none':'block';
+  home.style.background=isHome?'#2f6fed':'#1c2740';home.style.color=isHome?'#fff':'#cfe0ff';
+  rec.style.background=isHome?'#1c2740':'#7c5cff';rec.style.color=isHome?'#cfe0ff':'#fff';
+  document.body.style.overflow='';window.scrollTo(0,0);
  }
- chips('recType','type');chips('recBudget','budget');chips('recUse','use');
- document.getElementById('recommendBtn').onclick=function(){document.getElementById('recommendSheet').style.display='block';};
- document.getElementById('recommendClose').onclick=function(){document.getElementById('recommendSheet').style.display='none';};
- var KW={photo:['影像','摄像头','徕卡','蔡司','哈苏','像素','长焦'],game:['游戏','电竞','散热','高刷','帧','性能','骁龙','天玑'],battery:['续航','大电池','mAh','快充'],business:['商务','办公','轻薄','折叠','手写笔'],parents:['大屏','护眼','大字体','简单','续航']};
+ home.onclick=function(){show(true);};
+ rec.onclick=function(){show(false);};
+ document.body.style.paddingBottom='96px';
+ function parseBudget(s){
+  s=(s||'').replace(/[,，\s]/g,'');
+  var m=s.match(/(\d+(?:\.\d+)?)(万|w|千|k)?/i);if(!m)return 999999;
+  var n=parseFloat(m[1]);if(m[2]==='万'||/w/i.test(m[2]||''))n*=10000;else if(m[2]==='千'||/k/i.test(m[2]||''))n*=1000;
+  return n;
+ }
+ var GROUPS=[
+  {keys:['拍照','摄影','相机','影像','拍视频'],kw:['影像','摄像头','徕卡','蔡司','哈苏','像素','长焦','光学'],label:'拍照'},
+  {keys:['游戏','打游戏','电竞','吃鸡','王者','原神'],kw:['游戏','电竞','散热','高刷','帧','性能','骁龙','天玑'],label:'打游戏'},
+  {keys:['续航','电池','待机','充电快'],kw:['续航','大电池','mAh','快充'],label:'续航'},
+  {keys:['爸妈','父母','老人','长辈'],kw:['大屏','护眼','续航','大电池'],label:'给爸妈'},
+  {keys:['商务','办公','工作','开会'],kw:['商务','办公','轻薄','折叠','手写笔'],label:'商务办公'},
+  {keys:['性价比','便宜','实惠','划算'],kw:[],label:'性价比'},
+  {keys:['屏幕','大屏','看视频','追剧'],kw:['大屏','护眼','高刷','OLED','英寸'],label:'屏幕'},
+  {keys:['轻薄','轻便','小屏'],kw:['轻薄','小屏'],label:'轻薄'}];
  document.getElementById('recGo').onclick=function(){
-  var parts=sel.type.split('-'),dev=parts[0],cat=parts[1];
-  var items=(window.DATA&&DATA.items||[]).filter(function(i){return (i.deviceType||'phone')===dev&&i.category===cat&&i.price>0&&i.price<=sel.budget;});
-  var used={};(window.DATA&&DATA.items||[]).forEach(function(i){if(i.category==='used')used[i.brand+i.name]=i.price;});
+  var budget=parseBudget(document.getElementById('recBudgetInput').value);
+  var req=document.getElementById('recReqInput').value||'';
+  var dev=/电脑|笔记本|台式|显卡|主板/.test(req)?'computer':'phone';
+  var cat=/二手|回收|闲鱼/.test(req)?'used':(/配件|耳机|手表|手环|充电器|键盘|鼠标/.test(req)?'accessory':'new');
+  var hits=GROUPS.filter(function(g){return g.keys.some(function(k){return req.indexOf(k)>=0;});});
+  var all=(typeof DATA!=='undefined'&&DATA.items)||[];
+  var used={};all.forEach(function(i){if(i.category==='used')used[i.brand+i.name]=i.price;});
+  var items=all.filter(function(i){return (i.deviceType||'phone')===dev&&i.category===cat&&i.price>0&&i.price<=budget;});
   items.forEach(function(i){
    var s=0,reasons=[];
-   var ratio=sel.budget>90000?0.5:i.price/sel.budget;
+   var ratio=budget>90000?0.5:i.price/budget;
    s+=Math.max(0,40-Math.abs(0.85-ratio)*60);
    if(i.refPrice&&i.refPrice>i.price){var off=(i.refPrice-i.price)/i.refPrice;s+=off*80;if(off>0.08)reasons.push('比参考价低'+Math.round(off*100)+'%');}
-   var rec=used[i.brand+i.name];
-   if(rec&&cat==='new'){var keep=rec/i.price;s+=keep*40;if(keep>0.45)reasons.push('回收价高、保值');}
+   var recP=used[i.brand+i.name];
+   if(recP&&cat==='new'){var keep=recP/i.price;s+=keep*40;if(keep>0.45)reasons.push('回收价高、保值');}
    var text=(i.name+' '+(i.spec||'')+' '+(i.note||'')+' '+JSON.stringify(i.hardware||[]));
-   (KW[sel.use]||[]).forEach(function(k){if(text.indexOf(k)>=0)s+=8;});
-   if(sel.use==='value'&&i.price<sel.budget*0.7)reasons.push('预算内价格实惠');
-   if(sel.use!=='value'&&(KW[sel.use]||[]).some(function(k){return text.indexOf(k)>=0;}))reasons.push('符合你的用途偏好');
+   hits.forEach(function(g){var c=g.kw.filter(function(k){return text.indexOf(k)>=0;}).length;if(c>0){s+=c*10;reasons.push('符合「'+g.label+'」');}});
+   if(budget<90000&&i.price<budget*0.7)reasons.push('预算内价格实惠');
    i._score=s;i._reasons=reasons;
   });
   items.sort(function(a,b){return b._score-a._score;});
   var top=items.slice(0,5),box=document.getElementById('recResult');
-  if(!top.length){box.innerHTML='<div class="sub">这个预算下暂时没有合适的，试试放宽预算。</div>';return;}
-  box.innerHTML='<b>为你推荐</b>'+top.map(function(i,idx){
-   return '<div style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px"><b>'+(idx+1)+'. '+i.brand+' '+i.name+'</b> <span style="color:#78c8ff">¥'+i.price+'</span><div class="sub">'+(i.spec||'')+(i._reasons.length?' · '+i._reasons.join('、'):'')+'</div></div>';
+  if(!top.length){box.innerHTML='<div class="sub">这个预算下暂时没有合适的，试试把预算填高一点。</div>';return;}
+  box.innerHTML='<b>猫猫为你推荐</b>'+top.map(function(i,idx){
+   return '<div style="background:#141d31;border:1px solid #263453;border-radius:16px;padding:16px;margin-top:12px"><b style="font-size:17px">'+(idx+1)+'. '+i.brand+' '+i.name+'</b> <span style="color:#78c8ff;font-weight:800">¥'+i.price+'</span><div class="sub" style="margin-top:6px">'+(i.spec||'')+(i._reasons.length?' · '+i._reasons.join('、'):'')+'</div></div>';
   }).join('');
  };
-})();
-</script>
-
-<div id="bottomNav" style="position:fixed;left:0;right:0;bottom:0;background:#0e1626;border-top:1px solid #24304d;display:flex;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom))">
-<button id="navHome" style="flex:1;background:#2f6fed;color:#fff;font-weight:800;font-size:16px;padding:13px;border-radius:14px;margin-right:10px">🏠 首页</button>
-<button id="navRecommend" style="flex:1;background:#1c2740;color:#cfe0ff;font-weight:800;font-size:16px;padding:13px;border-radius:14px">🐱 猫猫推荐</button>
-</div>
-<script>
-(function(){
- var home=document.getElementById('navHome'),rec=document.getElementById('navRecommend');
- function setTab(isHome){
-  home.style.background=isHome?'#2f6fed':'#1c2740';home.style.color=isHome?'#fff':'#cfe0ff';
-  rec.style.background=isHome?'#1c2740':'#7c5cff';rec.style.color=isHome?'#cfe0ff':'#fff';
- }
- home.onclick=function(){setTab(true);document.getElementById('recommendSheet').style.display='none';window.scrollTo({top:0,behavior:'smooth'});};
- rec.onclick=function(){setTab(false);document.getElementById('recommendSheet').style.display='block';};
- document.getElementById('recommendClose').addEventListener('click',function(){setTab(true);});
- document.body.style.paddingBottom='96px';
 })();
 </script>
 </body></html>
