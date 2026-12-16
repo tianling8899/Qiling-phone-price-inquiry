@@ -423,7 +423,7 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
  +'<div style="margin-top:18px"><b>你的要求</b><textarea id="recReqInput" rows="4" placeholder="比如：想买个拍照好、续航强的手机；或者给爸妈用的大屏手机；或者打游戏的二手手机；或者办公用的笔记本电脑" style="width:100%;box-sizing:border-box;margin-top:10px;background:#141d31;border:1px solid #263453;color:#eef2f8;border-radius:14px;padding:15px;font-size:16px;line-height:1.6"></textarea></div>'
  +'<button id="recGo" style="width:100%;background:#7c5cff;color:#fff;font-weight:800;font-size:17px;padding:16px;border-radius:16px;border:0;margin-top:20px">让猫猫推荐</button>'
  +'<div id="recResult" style="margin-top:18px"></div>'
- +'<div class="sub" style="margin-top:14px">推荐基于应用内价格与回收价数据综合打分，仅供参考，实际售价以渠道为准。</div>';
+ +'<button id="recDisclaimerBtn" style="width:100%;background:#1c2740;color:#ffd98a;font-weight:700;padding:13px;border-radius:14px;border:1px solid #263453;margin-top:18px">📜 猫猫推荐免责声明（点开查看）</button>';
  var home=document.getElementById('navHome'),rec=document.getElementById('navRecommend');
  function show(isHome){
   document.getElementById('homePage').style.display=isHome?'block':'none';
@@ -499,6 +499,27 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
  var creator=document.getElementById('creatorSheet');
  document.getElementById('creatorBtn').addEventListener('click',function(){lock(true);});
  var cc=document.getElementById('creatorClose');if(cc)cc.addEventListener('click',function(){lock(false);});
+})();
+</script>
+
+<div id="recDisclaimerSheet" style="position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:38;overflow:auto">
+<div style="background:#101827;margin:24px 14px;border-radius:18px;padding:20px;line-height:1.8">
+<button class="close" id="recDisclaimerClose">✕</button>
+<h2 style="margin:0 0 10px">猫猫推荐免责声明</h2>
+<p>1. 「猫猫推荐」是根据应用内已收录的价格、回收价等数据，按预算匹配、优惠幅度、保值情况等因素自动计算生成的推荐结果，仅供选购参考，不构成购买建议或承诺。</p>
+<p>2. 推荐结果受数据收录范围和更新时间影响，可能存在遗漏、延迟或错误；未被推荐的产品不代表其品质或性价比不佳。</p>
+<p>3. 推荐中涉及的价格为数据采集时的参考价，实际售价、优惠活动、库存情况以各购买渠道页面为准；下单前请自行核对型号、配置和价格。</p>
+<p>4. 产品性能、拍照、续航等实际体验因人而异，推荐理由仅基于公开参数与数据匹配，不保证与个人实际感受一致。</p>
+<p>5. 用户应结合自身需求理性选购，因依据本推荐作出购买决定所产生的后果，由用户自行承担。</p>
+<button id="recDisclaimerOk" style="width:100%;background:#2f6fed;color:#fff;font-weight:800;font-size:16px;padding:14px;border-radius:14px;border:0;margin-top:14px">关闭</button>
+</div></div>
+<script>
+(function(){
+ var sheet=document.getElementById('recDisclaimerSheet');
+ document.addEventListener('click',function(e){
+  if(e.target&&e.target.id==='recDisclaimerBtn'){sheet.style.display='block';document.body.style.overflow='hidden';}
+  if(e.target&&(e.target.id==='recDisclaimerClose'||e.target.id==='recDisclaimerOk')){sheet.style.display='none';document.body.style.overflow='';}
+ });
 })();
 </script>
 </body></html>
