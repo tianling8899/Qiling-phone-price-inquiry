@@ -77,6 +77,7 @@ html,body{overflow-y:auto;-webkit-overflow-scrolling:touch}
 .people .person{min-width:0;padding:14px 6px}.people .person img{max-width:100%}.people .pname{font-size:17px;white-space:nowrap}#creatorSheet .box{padding-bottom:120px}
 #creatorSheet .box{padding-top:64px;margin-top:0}
 #creatorSheet{overflow:auto!important}#creatorSheet .box{position:relative!important;left:auto;right:auto;bottom:auto;margin:56px 14px 110px;border-radius:22px;max-height:none!important;padding-top:20px}
+#creatorSheet,#noticeSheet{display:none!important;pointer-events:none!important}
 </style></head><body>
 <div id="homePage"><header>
 <div class="headTop"><h1>凌价查</h1><button id="noticeBtn" style="margin-right:8px">公告</button><button id="creatorBtn">创作者</button></div>
@@ -561,7 +562,7 @@ document.addEventListener('click',function(e){
  var noticePage=makePage('noticeSheet','noticePage');
  function showPage(page){
   ['homePage','recommendPage','creatorPage','noticePage'].forEach(function(id){var el=document.getElementById(id);if(el)el.style.display=(el===page)?'block':'none';});
-  document.body.style.overflow='';window.scrollTo(0,0);
+  document.body.style.overflow='';window.scrollTo(0,0);var nav=document.getElementById('bottomNav');if(nav)nav.style.display=(page.id==='homePage'||page.id==='recommendPage')?'flex':'none';
  }
  window.__showPage=showPage;window.__creatorPage=creatorPage;window.__noticePage=noticePage;
  document.addEventListener('click',function(e){
