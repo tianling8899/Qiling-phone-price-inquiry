@@ -507,8 +507,15 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
 <button class="close" id="noticeClose">✕</button>
 <h2 style="margin:0 0 4px">📢 公告栏</h2>
 <div class="sub">最新版本 v1.6 · 2026-12-16 更新播报</div>
-<div style="margin-top:12px"><div style="margin-top:8px">· 应用改名为「凌价查」</div><div style="margin-top:8px">· 新增「猫猫推荐」：填写预算和要求，智能推荐合适的产品，点开可看详情</div><div style="margin-top:8px">· 底部新增首页 / 猫猫推荐切换</div><div style="margin-top:8px">· 创作者页更新：孙英豪（柒凌）、姚泓宇（凌峰）、猫猫（Muse）</div></div>
-<div id="noticeHistory" style="margin-top:18px"><b>历史版本更新</b><div class="sub">点开任意版本查看该版更新内容</div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.5</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">数据大扩充至 3119 条，全部价格每天自动更新同步所有用户。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.11</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增公告栏，修复首页列表显示。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.10</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">设备估价先征得同意，自制选择样式。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.8</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">共创者姚泓宇加入创作者页。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.7</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">二手回收价加入全品牌机型。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.4</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增我的设备估价。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.2</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增电脑查询模块。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">免责声明进入时先弹全文，同意后使用。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.3</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增免责声明。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.2</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增创作者页。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.0</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">首版发布：新机、二手、配件、硬件四大板块。</div></div></div>
+<div style="margin-top:12px;line-height:1.9">
+<div>· <b>应用改名</b>：数码价格查询正式改名为「凌价查」，桌面图标名同步更换。</div>
+<div>· <b>新增「猫猫推荐」</b>：在底部切换到猫猫推荐页，自己填写预算（支持 3000、3千、1万）和要求（如拍照好、续航强、给爸妈用、打游戏、办公笔记本），猫猫从全部价格数据里按预算匹配、优惠幅度、保值率、品牌偏好、大存储、降价趋势综合打分，推荐前 5 款并说明理由；推荐卡片可直接点开详情和购买渠道；同款不重复推荐。</div>
+<div>· <b>底部切换栏</b>：新增「首页 / 猫猫推荐」底部切换，和手机/电脑切换一样的样式。</div>
+<div>· <b>创作者页更新</b>：孙英豪（柒凌）、姚泓宇（凌峰）、猫猫（Muse）三人同框；创作者与公告改为整页显示。</div>
+<div>· <b>免责声明</b>：猫猫推荐页新增免责声明模块，点开查看全文，不自动弹出。</div>
+<div>· <b>修复</b>：主页进入即可滑动；公告可正常打开关闭；弹窗打开时背景锁定。</div>
+<div>· <b>数据</b>：全部价格（含扩充数据）每天自动更新，上午刷新、约 11:44 同步到所有用户的应用。</div>
+</div><div id="noticeHistory" style="margin-top:18px"><b>历史版本更新</b><div class="sub">点开任意版本查看该版更新内容</div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.5</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">数据大扩充至 3119 条，全部价格每天自动更新同步所有用户。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.11</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增公告栏，修复首页列表显示。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.10</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">设备估价先征得同意，自制选择样式。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.8</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">共创者姚泓宇加入创作者页。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.7</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">二手回收价加入全品牌机型。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.4</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增我的设备估价。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4.2</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增电脑查询模块。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.4</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">免责声明进入时先弹全文，同意后使用。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.3</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增免责声明。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.2</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">新增创作者页。</div></div><div class="histVer" style="background:#141d31;border-radius:14px;padding:14px 16px;margin-top:10px;cursor:pointer"><b>v1.0</b> <span class="sub">2026-12-16</span><div class="histBody" style="display:none;margin-top:8px">首版发布：新机、二手、配件、硬件四大板块。</div></div></div>
 <button id="noticeOk" style="width:100%;background:#2f6fed;color:#fff;font-weight:800;font-size:16px;padding:14px;border-radius:14px;border:0;margin-top:18px">知道了</button>
 </div></div>
 <div id="bottomNav" style="position:fixed;left:0;right:0;bottom:0;background:#0e1626;border-top:1px solid #24304d;display:flex;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom))">
@@ -537,5 +544,34 @@ document.addEventListener('click',function(e){
  var hv=e.target&&e.target.closest?e.target.closest('.histVer'):null;
  if(hv){var b=hv.querySelector('.histBody');if(b)b.style.display=b.style.display==='none'?'block':'none';}
 });
+</script>
+
+<script>
+(function(){
+ function makePage(sheetId,pageId){
+  var sheet=document.getElementById(sheetId);if(!sheet)return null;
+  var page=document.createElement('div');page.id=pageId;page.style.cssText='display:none;padding:56px 16px 110px';
+  var box=sheet.querySelector('.box')||sheet.firstElementChild;
+  if(box){box.style.cssText='background:#101827;border-radius:18px;padding:20px;line-height:1.75';page.appendChild(box);}
+  sheet.style.display='none';
+  document.body.appendChild(page);
+  return page;
+ }
+ var creatorPage=makePage('creatorSheet','creatorPage');
+ var noticePage=makePage('noticeSheet','noticePage');
+ function showPage(page){
+  ['homePage','recommendPage','creatorPage','noticePage'].forEach(function(id){var el=document.getElementById(id);if(el)el.style.display=(el===page)?'block':'none';});
+  document.body.style.overflow='';window.scrollTo(0,0);
+ }
+ window.__showPage=showPage;window.__creatorPage=creatorPage;window.__noticePage=noticePage;
+ document.addEventListener('click',function(e){
+  var id=e.target&&e.target.id;
+  if(id==='creatorBtn')showPage(creatorPage);
+  if(id==='noticeBtn')showPage(noticePage);
+  if(id==='creatorClose'||id==='noticeClose'||id==='noticeOk')showPage(document.getElementById('homePage'));
+  if(id==='navHome')showPage(document.getElementById('homePage'));
+  if(id==='navRecommend')showPage(document.getElementById('recommendPage'));
+ },true);
+})();
 </script>
 </body></html>
