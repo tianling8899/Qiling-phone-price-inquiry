@@ -480,4 +480,19 @@ try{if(!localStorage.getItem("ppd_disclaimer_agreed"))openDisclaimer(false);}cat
  };
 })();
 </script>
+
+<script>
+(function(){
+ function lock(v){document.body.style.overflow=v?'hidden':'';document.documentElement.style.overflow=v?'hidden':'';}
+ var notice=document.getElementById('noticeSheet');
+ document.getElementById('noticeBtn').onclick=function(){
+  var h=document.getElementById('noticeHistory');if(h)h.style.display='block';
+  notice.style.display='block';lock(true);
+ };
+ ['noticeClose','noticeOk'].forEach(function(id){var b=document.getElementById(id);if(b)b.onclick=function(){notice.style.display='none';lock(false);try{localStorage.setItem('ppd_notice_v16','1');}catch(e){}};});
+ var creator=document.getElementById('creatorSheet');
+ document.getElementById('creatorBtn').addEventListener('click',function(){lock(true);});
+ var cc=document.getElementById('creatorClose');if(cc)cc.addEventListener('click',function(){lock(false);});
+})();
+</script>
 </body></html>
