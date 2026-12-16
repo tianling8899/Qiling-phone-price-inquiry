@@ -14,7 +14,9 @@
 
 ## 下载安装
 
-点这里下载安卓安装包（推荐最新版 v1.4.11）：[Qiling-digital-price-v1.4.11.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/Qiling-digital-price-v1.4.11.apk)
+点这里下载安卓安装包（推荐最新版 v1.5）：[Qiling-digital-price-v1.5.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/Qiling-digital-price-v1.5.apk)
+
+旧版本保留可供选择：[v1.4.11](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/Qiling-digital-price-v1.4.11.apk)
 
 上一版 v1.4 也保留下载：[Qiling-phone-price-v1.4.apk](https://github.com/tianling8899/Qiling-phone-price-inquiry/raw/main/Qiling-phone-price-v1.4.apk)
 
